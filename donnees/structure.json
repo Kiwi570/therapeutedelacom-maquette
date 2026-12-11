@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Manon, Thérapeute de la Com'",
+  "url": "https://therapeutedelacom-maquette.vercel.app/",
+  "telephone": "+33761114096",
+  "email": "manon@therapeutedelacom.fr",
+  "areaServed": "FR",
+  "founder": { "@type": "Person", "name": "Manon Bonnet" },
+  "sameAs": ["https://www.instagram.com/therapeute_de_la_com/"],
+  "description": { "fr": "Accompagnement en communication pour les entreprises qui n'ont pas le temps, les ressources ou les compétences en interne : diagnostic et stratégie, accompagnement et formation, délégation de missions." }
+}

@@ -1,0 +1,15 @@
+{
+  "nom": "Manon, Thérapeute de la Com'",
+  "adresse": "https://therapeutedelacom-maquette.vercel.app",
+  "siteActuel": "www.therapeutedelacom.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "accompagnements", "manon", "cabinet", "contact"],
+  "actionEntete": { "page": "contact" },
+  "couleurs": { "fond": "#ffffff", "texte": "#1c2b2e", "voile": "#2f5f6b", "ouverture": "#ffffff", "menu": "#2f5f6b", "theme": "#ffffff" },
+  "formeVoile": "iris",
+  "contact": { "telephone": "07 61 11 40 96", "telephoneLien": "+33761114096", "email": "manon@therapeutedelacom.fr", "zone": "Toute la France", "instagram": "https://www.instagram.com/therapeute_de_la_com/", "instagramNom": "@therapeute_de_la_com" },
+  "polices": ["/assets/fonts/parkinsans.woff2"],
+  "imagePartage": "accueil-ouverture-1280.webp",
+  "curseur": false
+}

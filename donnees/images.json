@@ -1,0 +1,1152 @@
+{
+  "logo-complet": {
+    "nom": "logo-complet",
+    "source": "recu/logo.png",
+    "role": "logo",
+    "alt": "Manon, Thérapeute de la com'",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "7d14327d06ad5a9c",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-complet-240.webp",
+      "logo-complet-480.webp"
+    ],
+    "poids": {
+      "logo-complet-240.webp": 9858,
+      "logo-complet-480.webp": 22890
+    },
+    "media": "c.media({ nom: 'logo-complet', alt: \"Manon, Thérapeute de la com'\", sizes: '240px' })"
+  },
+  "accueil-ouverture": {
+    "nom": "accueil-ouverture",
+    "source": "recu/parle-ta-com.jpg",
+    "role": "ouverture",
+    "alt": "Manon, souriante, lunettes rondes, devant un mur bleu",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "dfc4b0b446c0ecdc",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800,
+      1280
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 36%"
+    },
+    "cadrage": "50% 36%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 94,
+      "top": 0,
+      "width": 1333,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "accueil-ouverture-480.webp",
+      "accueil-ouverture-800.webp",
+      "accueil-ouverture-1280.webp",
+      "accueil-ouverture-mobile-640.webp",
+      "accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "accueil-ouverture-480.webp": 34890,
+      "accueil-ouverture-800.webp": 79056,
+      "accueil-ouverture-1280.webp": 173776,
+      "accueil-ouverture-mobile-640.webp": 93092,
+      "accueil-ouverture-mobile-1080.webp": 180332
+    },
+    "media": "c.media({ nom: 'accueil-ouverture', alt: \"Manon, souriante, lunettes rondes, devant un mur bleu\", cadrage: '50% 36%', cadrageMobile: '50% 36%', sizes: '100vw', priorite: true })"
+  },
+  "accueil-manon": {
+    "nom": "accueil-manon",
+    "source": "recu/manon-therapeute-com-accompagnement.jpg",
+    "role": "portrait",
+    "alt": "Manon, assise devant une étagère, sourire aux lèvres",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "788b3c3e1ca1bfe6",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      784
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 507,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "accueil-manon-480.webp",
+      "accueil-manon-640.webp",
+      "accueil-manon-784.webp"
+    ],
+    "poids": {
+      "accueil-manon-480.webp": 36106,
+      "accueil-manon-640.webp": 58444,
+      "accueil-manon-784.webp": 81994
+    },
+    "media": "c.media({ nom: 'accueil-manon', alt: \"Manon, assise devant une étagère, sourire aux lèvres\", cadrage: '50% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "manon-ouverture": {
+    "nom": "manon-ouverture",
+    "source": "recu/communication-gerer.png",
+    "role": "ouverture",
+    "alt": "Manon rit devant son ordinateur, mur bleu à chevrons",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "eadf90da4460e0e8",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 42%"
+    },
+    "cadrage": "38% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 5.6,
+      "l": 87.5,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "manon-ouverture-640.webp",
+      "manon-ouverture-1280.webp",
+      "manon-ouverture-1920.webp",
+      "manon-ouverture-mobile-640.webp"
+    ],
+    "poids": {
+      "manon-ouverture-640.webp": 21720,
+      "manon-ouverture-1280.webp": 64630,
+      "manon-ouverture-1920.webp": 130288,
+      "manon-ouverture-mobile-640.webp": 56108
+    },
+    "media": "c.media({ nom: 'manon-ouverture', alt: \"Manon rit devant son ordinateur, mur bleu à chevrons\", cadrage: '38% 42%', cadrageMobile: '50% 42%', sizes: '100vw', priorite: true })"
+  },
+  "formule-clair": {
+    "nom": "formule-clair",
+    "source": "recu/j-ai-besoin-y-2.png",
+    "role": "carte-service",
+    "alt": "Carnet fuchsia, stylo Manon, souris et tasse à pois sur un sous-main en liège",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7daea2aa3c271151",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "52% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "formule-clair-480.webp",
+      "formule-clair-640.webp",
+      "formule-clair-1168.webp"
+    ],
+    "poids": {
+      "formule-clair-480.webp": 40572,
+      "formule-clair-640.webp": 69646,
+      "formule-clair-1168.webp": 206590
+    },
+    "media": "c.media({ nom: 'formule-clair', alt: \"Carnet fuchsia, stylo Manon, souris et tasse à pois sur un sous-main en liège\", cadrage: '52% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "formule-main": {
+    "nom": "formule-main",
+    "source": "recu/j-ai-besoin-y.jpg",
+    "role": "carte-service",
+    "alt": "Manon en robe fuchsia, une tablette à la main",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a7c0a66a34cd6000",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "58% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "formule-main-480.webp",
+      "formule-main-640.webp",
+      "formule-main-1168.webp"
+    ],
+    "poids": {
+      "formule-main-480.webp": 30418,
+      "formule-main-640.webp": 44802,
+      "formule-main-1168.webp": 98580
+    },
+    "media": "c.media({ nom: 'formule-main', alt: \"Manon en robe fuchsia, une tablette à la main\", cadrage: '58% 46%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "formule-deleguer": {
+    "nom": "formule-deleguer",
+    "source": "recu/j-ai-besoin-deleguer.jpg",
+    "role": "carte-service",
+    "alt": "Manon en chemisier fleuri, au travail sur son ordinateur",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8775aa06079f06b0",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "38% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "formule-deleguer-480.webp",
+      "formule-deleguer-640.webp",
+      "formule-deleguer-1168.webp"
+    ],
+    "poids": {
+      "formule-deleguer-480.webp": 48974,
+      "formule-deleguer-640.webp": 77420,
+      "formule-deleguer-1168.webp": 183286
+    },
+    "media": "c.media({ nom: 'formule-deleguer', alt: \"Manon en chemisier fleuri, au travail sur son ordinateur\", cadrage: '38% 41%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "contact-portrait": {
+    "nom": "contact-portrait",
+    "source": "recu/pink-poppy-flowers.jpg",
+    "role": "portrait",
+    "alt": "Manon debout, sourire, mains jointes, sur fond blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a63ec798a48ad51c",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 24.6,
+      "y": 18.2,
+      "l": 46.6,
+      "h": 77.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.9,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.77,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.74,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 268,
+      "top": 0,
+      "width": 678,
+      "height": 848,
+      "source": [
+        1264,
+        848
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "contact-portrait-480.webp",
+      "contact-portrait-640.webp"
+    ],
+    "poids": {
+      "contact-portrait-480.webp": 24220,
+      "contact-portrait-640.webp": 35536
+    },
+    "media": "c.media({ nom: 'contact-portrait', alt: \"Manon debout, sourire, mains jointes, sur fond blanc\", sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "exemple-educatif": {
+    "nom": "exemple-educatif",
+    "source": "recu/1-contenu-educatif-expliquer.png",
+    "role": "vignette",
+    "alt": "Exemple de contenu éducatif : un visuel sur des postures de yoga prénatal",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "86119df2af080179",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "54% 50%",
+    "sujet": {
+      "x": 3.8,
+      "y": 0,
+      "l": 92.3,
+      "h": 97.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 627,
+      "height": 784,
+      "source": [
+        627,
+        787
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "627 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "exemple-educatif-480.webp",
+      "exemple-educatif-640.webp"
+    ],
+    "poids": {
+      "exemple-educatif-480.webp": 23262,
+      "exemple-educatif-640.webp": 31990
+    },
+    "media": "c.media({ nom: 'exemple-educatif', alt: \"Exemple de contenu éducatif : un visuel sur des postures de yoga prénatal\", cadrage: '54% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "exemple-humain": {
+    "nom": "exemple-humain",
+    "source": "recu/2-contenu-humain-montrer.png",
+    "role": "vignette",
+    "alt": "Exemple de contenu humain : un portrait sous le titre « Qui suis-je ? »",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f3fc4108e2ed1eb7",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "44% 47%",
+    "sujet": {
+      "x": 19.2,
+      "y": 12.5,
+      "l": 57.7,
+      "h": 72.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 628,
+      "height": 785,
+      "source": [
+        628,
+        787
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "628 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "exemple-humain-480.webp",
+      "exemple-humain-640.webp"
+    ],
+    "poids": {
+      "exemple-humain-480.webp": 16150,
+      "exemple-humain-640.webp": 21940
+    },
+    "media": "c.media({ nom: 'exemple-humain', alt: \"Exemple de contenu humain : un portrait sous le titre « Qui suis-je ? »\", cadrage: '44% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "exemple-transformation": {
+    "nom": "exemple-transformation",
+    "source": "recu/3-contenu-transformation-montrer.png",
+    "role": "vignette",
+    "alt": "Exemple de contenu transformation : « Vos mots doux » sur fond de confettis",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5ae4a2ec9e577ac8",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "53% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 6.2,
+      "l": 96.2,
+      "h": 93.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 1,
+      "width": 628,
+      "height": 785,
+      "source": [
+        628,
+        786
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "628 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "exemple-transformation-480.webp",
+      "exemple-transformation-640.webp"
+    ],
+    "poids": {
+      "exemple-transformation-480.webp": 43364,
+      "exemple-transformation-640.webp": 58894
+    },
+    "media": "c.media({ nom: 'exemple-transformation', alt: \"Exemple de contenu transformation : « Vos mots doux » sur fond de confettis\", cadrage: '53% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "grok/cabinet-ouverture": {
+    "nom": "grok/cabinet-ouverture",
+    "source": "recu/grok/cabinet-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Fauteuil en velours orange devant un mur bleu clair, carnet et tasse sur une petite table",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "496b208ea097ba4f",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "41% 67%"
+    },
+    "cadrage": "62% 60%",
+    "sujet": {
+      "x": 50,
+      "y": 11.1,
+      "l": 50,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.76,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/cabinet-ouverture-640.webp",
+      "grok/cabinet-ouverture-1280.webp",
+      "grok/cabinet-ouverture-1920.webp",
+      "grok/cabinet-ouverture-mobile-640.webp",
+      "grok/cabinet-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/cabinet-ouverture-640.webp": 12348,
+      "grok/cabinet-ouverture-1280.webp": 34278,
+      "grok/cabinet-ouverture-1920.webp": 61278,
+      "grok/cabinet-ouverture-mobile-640.webp": 26624,
+      "grok/cabinet-ouverture-mobile-1080.webp": 57608
+    },
+    "media": "c.media({ nom: 'grok/cabinet-ouverture', alt: \"Fauteuil en velours orange devant un mur bleu clair, carnet et tasse sur une petite table\", cadrage: '62% 60%', cadrageMobile: '41% 67%', sizes: '100vw', priorite: true })"
+  },
+  "grok/article-contenus": {
+    "nom": "grok/article-contenus",
+    "source": "recu/grok/article-contenus-net.jpg",
+    "role": "carte-service",
+    "alt": "Trois objets sur une table bleu clair : un carnet ouvert, un cadre photo vide, une jeune pousse en pot",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "30f61c33501324dc",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "60% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 6.7,
+      "l": 100,
+      "h": 80
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 528,
+      "top": 0,
+      "width": 1200,
+      "height": 800,
+      "source": [
+        1728,
+        800
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/article-contenus-480.webp",
+      "grok/article-contenus-640.webp",
+      "grok/article-contenus-1168.webp"
+    ],
+    "poids": {
+      "grok/article-contenus-480.webp": 8760,
+      "grok/article-contenus-640.webp": 13188,
+      "grok/article-contenus-1168.webp": 32808
+    },
+    "media": "c.media({ nom: 'grok/article-contenus', alt: \"Trois objets sur une table bleu clair : un carnet ouvert, un cadre photo vide, une jeune pousse en pot\", cadrage: '60% 52%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/article-scan": {
+    "nom": "grok/article-scan",
+    "source": "recu/grok/article-scan-net.jpg",
+    "role": "carte-service",
+    "alt": "Une loupe et un petit sablier posés sur un bureau blanc, à côté de pastilles adhésives orange",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "8fe1541cffbe9c34",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 32%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 80
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 62,
+      "top": 0,
+      "width": 1155,
+      "height": 770,
+      "source": [
+        1728,
+        770
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/article-scan-480.webp",
+      "grok/article-scan-640.webp",
+      "grok/article-scan-1168.webp"
+    ],
+    "poids": {
+      "grok/article-scan-480.webp": 11596,
+      "grok/article-scan-640.webp": 18576,
+      "grok/article-scan-1168.webp": 55614
+    },
+    "media": "c.media({ nom: 'grok/article-scan', alt: \"Une loupe et un petit sablier posés sur un bureau blanc, à côté de pastilles adhésives orange\", cadrage: '50% 32%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/appel-fond": {
+    "nom": "grok/appel-fond",
+    "source": "recu/grok/appel-fond.jpg",
+    "role": "section-fond",
+    "alt": "Mur bleu à chevrons baigné de soleil, ombre d'une plante",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "917ca4cd33cc8d2b",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "40% 50%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 93.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/appel-fond-640.webp",
+      "grok/appel-fond-1280.webp",
+      "grok/appel-fond-1920.webp",
+      "grok/appel-fond-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/appel-fond-640.webp": 38066,
+      "grok/appel-fond-1280.webp": 148812,
+      "grok/appel-fond-1920.webp": 271258,
+      "grok/appel-fond-mobile-640.webp": 124032
+    },
+    "media": "c.media({ nom: 'grok/appel-fond', alt: \"Mur bleu à chevrons baigné de soleil, ombre d'une plante\", cadrage: '40% 50%', cadrageMobile: '50% 50%', sizes: '100vw' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Fauteuil orange vide, une paire de lunettes posée sur l'assise",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "cff79a0cb657852a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 55%"
+    },
+    "cadrage": "62% 55%",
+    "sujet": {
+      "x": 43.8,
+      "y": 33.3,
+      "l": 56.2,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.84,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1600.webp",
+      "grok/page-404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 22654,
+      "grok/page-404-1280.webp": 72098,
+      "grok/page-404-1600.webp": 100458,
+      "grok/page-404-mobile-640.webp": 46886
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Fauteuil orange vide, une paire de lunettes posée sur l'assise\", cadrage: '62% 55%', cadrageMobile: '50% 55%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

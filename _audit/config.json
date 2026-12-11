@@ -1,0 +1,35 @@
+{
+ "siteActuel": "www.therapeutedelacom.fr",
+ "pagesTypes": [
+  "/",
+  "/accompagnements",
+  "/qui-je-suis",
+  "/le-cabinet",
+  "/le-cabinet/3-types-de-contenus",
+  "/contact"
+ ],
+ "effets": [
+  "plume",
+  "respire",
+  "ordonnance",
+  "pastilles",
+  "signature",
+  "etiquettes",
+  "bouee",
+  "disques",
+  "mots-cles",
+  "fiches",
+  "types",
+  "roule",
+  "bulle",
+  "balance"
+ ],
+ "lieuxReels": [
+  "Hautes-Alpes"
+ ],
+ "momentGestes": [
+  "[data-symptome=\"temps\"]",
+  "[data-symptome=\"apprendre\"]",
+  "[data-symptome=\"hasard\"]"
+ ]
+}

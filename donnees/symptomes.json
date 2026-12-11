@@ -1,0 +1,10 @@
+[
+  { "id": "commencer", "texte": { "fr": "Je ne sais pas par où commencer" }, "formule": "clair", "terrains": ["strategie"] },
+  { "id": "recul", "texte": { "fr": "Je manque de recul sur ma com'" }, "formule": "clair", "terrains": ["strategie"] },
+  { "id": "hasard", "texte": { "fr": "Je publie un peu au hasard" }, "formule": "clair", "terrains": ["strategie", "reseaux"] },
+  { "id": "apprendre", "texte": { "fr": "Je veux apprendre à le faire moi-même" }, "formule": "main", "terrains": ["reseaux", "canva"] },
+  { "id": "bricole", "texte": { "fr": "Canva, CapCut : je bricole" }, "formule": "main", "terrains": ["canva", "photos"] },
+  { "id": "idees", "texte": { "fr": "Je n'ai plus d'idées de contenus" }, "formule": "main", "terrains": ["reseaux", "photos"] },
+  { "id": "temps", "texte": { "fr": "Je n'ai pas le temps" }, "formule": "deleguer", "terrains": ["reseaux", "supports"] },
+  { "id": "abandon", "texte": { "fr": "Ma fiche Google et mon site sont à l'abandon" }, "formule": "deleguer", "terrains": ["google", "site"] }
+]

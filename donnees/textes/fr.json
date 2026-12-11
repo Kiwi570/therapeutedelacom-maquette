@@ -1,0 +1,310 @@
+{
+ "commun": {
+  "navigation": "Navigation principale",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "langueAutre": "Version française",
+  "actionEntete": "On parle de ta com' ?",
+  "appeler": "Appeler",
+  "ecrire": "Écrire",
+  "sommaire": "Sommaire",
+  "retourHaut": "Retour en haut",
+  "maquette": "Maquette de démonstration : formulaire simulé, rien n'est envoyé.",
+  "evitement": "Aller au contenu",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "introLigne": "Thérapeute de la com'",
+  "zone": "Toute la France",
+  "suisMoi": "Suis-moi sur Instagram",
+  "coordonnees": "Coordonnées",
+  "mentions": "Mentions légales",
+  "confidentialite": "Politique de confidentialité",
+  "aCompleter": "à compléter",
+  "logoAlt": "Manon, Thérapeute de la Com'"
+ },
+ "pages": {
+  "accueil": {
+   "titre": "Manon, Thérapeute de la Com' · la communication qui s'adapte à ton entreprise",
+   "description": "Diagnostic et stratégie, coup de main et formation, ou délégation : Manon accompagne la communication des indépendants, commerçants, artisans et pros du bien-être, partout en France.",
+   "nav": "Accueil",
+   "partageAlt": "Manon, souriante devant un mur bleu, et le titre « Tu as une entreprise à faire tourner »",
+   "accroche": "Ta com', sans prise de tête"
+  },
+  "accompagnements": {
+   "titre": "Accompagnements · Manon, Thérapeute de la Com'",
+   "description": "Trois façons de travailler avec Manon : y voir plus clair, un coup de main, ou déléguer ta communication.",
+   "nav": "Accompagnements",
+   "partageAlt": "Les trois accompagnements de Manon",
+   "accroche": "Trois façons de travailler ensemble"
+  },
+  "manon": {
+   "titre": "Qui je suis · Manon, Thérapeute de la Com'",
+   "description": "Master en communication et marketing, 7 ans comme responsable communication : Manon raconte son parcours et sa conviction.",
+   "nav": "Qui je suis",
+   "partageAlt": "Portrait de Manon devant une étagère",
+   "accroche": "Hello, moi c'est Manon"
+  },
+  "cabinet": {
+   "titre": "Le Cabinet · ressources de Manon, Thérapeute de la Com'",
+   "description": "Articles et conseils pour clarifier ta communication, organiser ton contenu et être visible simplement en ligne.",
+   "nav": "Le Cabinet",
+   "partageAlt": "Fauteuil orange devant un mur bleu clair, la salle d'attente du Cabinet",
+   "accroche": "Ressources et conseils"
+  },
+  "article-contenus": {
+   "titre": "3 types de contenus à faire quand tu es pro du bien-être · Le Cabinet",
+   "description": "Contenu éducatif, contenu humain, contenu transformation : les trois familles qui suffisent à couvrir l'essentiel de ta communication.",
+   "nav": "3 types de contenus",
+   "partageAlt": "Trois objets sur une table bleu clair",
+   "accroche": "3 types de contenus"
+  },
+  "contact": {
+   "titre": "Contact · Manon, Thérapeute de la Com'",
+   "description": "Raconte à Manon ce qui se passe dans ta communication : e-mail, téléphone ou formulaire. Partout en France.",
+   "nav": "Contact",
+   "partageAlt": "Manon en robe fuchsia, tablette à la main",
+   "accroche": "On parle de ta com' ?"
+  },
+  "404": {
+   "titre": "Page introuvable · Manon, Thérapeute de la Com'",
+   "description": "Cette page n'existe pas ou plus.",
+   "nav": "Page introuvable",
+   "partageAlt": "Page introuvable",
+   "accroche": "Page introuvable"
+  }
+ },
+ "accueil": {
+  "hero": {
+   "titre1": "Tu as une entreprise",
+   "titre2": "à faire tourner.",
+   "sous": "Et une communication à gérer.",
+   "texte": "Pas toujours le temps, les idées ou le recul pour t'en occuper ? Je t'aide à structurer, améliorer et gérer la communication de ton entreprise, selon tes besoins et ton quotidien.",
+   "action": "On parle de ta com' ?",
+   "info": "Conseil, formation ou délégation · toute la France",
+   "alt": "Manon, souriante, lunettes rondes, devant un mur bleu"
+  },
+  "ordonnance": {
+   "titre": "Qu'est-ce qui coince dans ta com' ?",
+   "texte": "Coche ce qui te parle : ton ordonnance s'écrit aussitôt.",
+   "mobileVide": "Voir mon ordonnance",
+   "mobile": "Prescription :",
+   "groupe": "Ce qui coince",
+   "entete": "Ordonnance",
+   "pour": "Pour : toi, et ton entreprise",
+   "symptomes": "Symptômes notés",
+   "aucun": "En attente de tes symptômes…",
+   "prescription": "Prescription",
+   "terrains": "À travailler",
+   "posologie": "Posologie : un premier échange, pour en parler.",
+   "tampon": "Manon · Thérapeute de la com'",
+   "envoyer": "Envoyer ma demande",
+   "voir": "Voir les trois accompagnements",
+   "annonce": "Prescription : {formule}.",
+   "annonceVide": "Aucun symptôme coché."
+  },
+  "manon": {
+   "titre": "Hello, moi c'est Manon",
+   "sous": "La Thérapeute de la Com' derrière tout ça.",
+   "texte1": "Diplômée d'un master en communication/marketing et forte de 7 ans d'expérience comme responsable communication, j'accompagne les entreprises qui n'ont pas forcément le temps, les ressources ou les compétences en interne pour gérer leur communication.",
+   "texte2": "J'aime découvrir de nouveaux métiers, comprendre le quotidien des entrepreneurs et trouver des solutions concrètes, adaptées à leur réalité.",
+   "ans": "ans comme responsable communication",
+   "master": "Master",
+   "masterTexte": "en communication et marketing",
+   "lien": "Mon parcours",
+   "alt": "Manon, assise devant une étagère, sourire aux lèvres",
+   "signature": "Manon"
+  },
+  "terrains": {
+   "titre": "Mes terrains de jeu",
+   "texte": "De la stratégie aux outils du quotidien : là où je mets les mains dans ta com'."
+  },
+  "temoignages": {
+   "titre": "Ce que l'on dit de moi…",
+   "lire": "Lire tout le témoignage",
+   "fermer": "Replier"
+  },
+  "cabinet": {
+   "titre": "Le Cabinet",
+   "texte": "Mes ressources pour clarifier ta communication, organiser ton contenu et être visible simplement en ligne.",
+   "insta": "Et chaque semaine, une séance du Cabinet sur Instagram.",
+   "tout": "Ouvrir le Cabinet"
+  },
+  "appel": {
+   "titre1": "Bon, assez parlé de moi.",
+   "titre2": "Et si on parlait de toi ?",
+   "texte": "Tu as une question, un projet, ou simplement besoin d'un peu de recul sur ta communication ? Raconte-moi ce qui se passe, et on verra ensemble comment je peux t'aider.",
+   "action": "C'est parti !",
+   "conviction": "La communication qui s'adapte à ton entreprise. Pas l'inverse.",
+   "alt": "Mur bleu à chevrons baigné de soleil"
+  }
+ },
+ "articles": {
+  "contenus": {
+   "titre": "3 types de contenus à faire quand tu es pro du bien-être",
+   "resume": "Éducatif, humain, transformation : trois familles suffisent à couvrir l'essentiel.",
+   "alt": "Un carnet ouvert, un cadre photo vide et une jeune pousse sur une table bleu clair",
+   "lire": "Lire l'article"
+  },
+  "scan": {
+   "titre": "Le scan express avant de publier : vérifie ton contenu en 30 secondes",
+   "resume": "Une checklist simple à passer avant chaque publication.",
+   "alt": "Une loupe et un petit sablier sur un bureau blanc",
+   "lire": "Demander la checklist"
+  }
+ },
+ "introuvable": {
+  "titre": "La séance est terminée… ou n'a jamais commencé",
+  "texte": "Cette page n'existe pas ou plus. Pas de panique, on reprend depuis le début.",
+  "retour": "Revenir à l'accueil",
+  "alt": "Fauteuil orange vide, une paire de lunettes oubliée sur l'assise"
+ },
+ "accompagnements": {
+  "titre1": "Trois façons de",
+  "titre2": "travailler ensemble.",
+  "texte": "La communication qui s'adapte à ton entreprise, pas l'inverse. Choisis la porte d'entrée qui te ressemble.",
+  "action": "On parle de ta com' ?",
+  "info": "Chaque accompagnement se chiffre après un premier échange.",
+  "porte": "Voir",
+  "pourquoi": "Ce que l'on fait",
+  "tarifs": {
+   "titre": "Et le tarif ?",
+   "texte": "Pas de grille toute faite : chaque accompagnement se chiffre après un premier échange, selon ta situation et ce dont tu as besoin.",
+   "action": "Demander un premier échange"
+  },
+  "hesite": {
+   "titre": "Tu hésites encore ?",
+   "texte": "Passe par l'ordonnance : coche ce qui coince dans ta com', elle te dit par où commencer.",
+   "action": "Faire mon ordonnance"
+  }
+ },
+ "manon": {
+  "titre1": "Hello,",
+  "titre2": "moi c'est Manon.",
+  "texte": "La Thérapeute de la Com' derrière tout ça.",
+  "action": "On parle de ta com' ?",
+  "info": "7 ans comme responsable communication",
+  "alt": "Manon rit devant son ordinateur, mur bleu à chevrons",
+  "parcours": {
+   "titre": "Mon parcours",
+   "texte1": "Diplômée d'un master en communication/marketing et forte de 7 ans d'expérience comme responsable communication, j'accompagne les entreprises qui n'ont pas forcément le temps, les ressources ou les compétences en interne pour gérer leur communication.",
+   "texte2": "J'aime découvrir de nouveaux métiers, comprendre le quotidien des entrepreneurs et trouver des solutions concrètes, adaptées à leur réalité.",
+   "r1": "Master",
+   "r1t": "en communication et marketing",
+   "r2": "ans",
+   "r2t": "comme responsable communication",
+   "r3": "France",
+   "r3t": "zone d'intervention : toute la France"
+  },
+  "pourqui": {
+   "titre": "Pour qui ?",
+   "texte": "Les indépendants, les artisans, les commerçants, les petites entreprises… et tout particulièrement les pros du bien-être.",
+   "liste": "Indépendants · Artisans · Commerçants · Petites entreprises · Pros du bien-être"
+  },
+  "conviction": {
+   "l1": "La communication doit s'adapter",
+   "l2": "à ton entreprise.",
+   "l3": "Pas l'inverse."
+  },
+  "temoin": {
+   "titre": "Ce qu'en dit Marie Bo"
+  },
+  "fin": {
+   "titre": "Et toi, qu'est-ce qui se passe dans ta com' ?",
+   "action": "Raconte-moi"
+  }
+ },
+ "cabinet": {
+  "titre": "Le Cabinet",
+  "texte": "Mes ressources pour clarifier ta communication, organiser ton contenu et être visible simplement en ligne.",
+  "action": "Lire le dernier article",
+  "info": "Et une séance chaque semaine sur Instagram",
+  "alt": "Fauteuil en velours orange devant un mur bleu clair, carnet et tasse sur une petite table",
+  "articles": {
+   "titre": "Les ressources"
+  },
+  "scan": {
+   "texte": "Une checklist simple pour vérifier ton contenu avant de publier et communiquer avec plus de clarté.",
+   "pdf": "Checklist en PDF · 4,43 Mo"
+  },
+  "insta": {
+   "titre": "Une séance par semaine",
+   "texte": "Chaque semaine, une séance du Cabinet sur Instagram : des conseils concrets pour ta com'. Quelques sujets déjà abordés :",
+   "action": "Suivre le Cabinet sur Instagram",
+   "f1": "Le test des 10 secondes",
+   "f1t": "Ton profil ou ton site : est-ce qu'on comprend ce que tu fais en 10 secondes ?",
+   "f2": "Faire le point avant d'en rajouter",
+   "f2t": "Regarder ce qui existe déjà avant d'ajouter une tâche de plus.",
+   "f3": "Comment t'ont-ils connue ?",
+   "f3t": "La question à poser à tes clients pour savoir ce qui marche vraiment."
+  },
+  "fin": {
+   "titre": "Une question sur ta com' ?",
+   "texte": "Écris-moi, même sans projet précis.",
+   "action": "On parle de ta com' ?"
+  }
+ },
+ "article": {
+  "meta": "Manon, Thérapeute de la Com' · 26 septembre 2024 · mis à jour le 19 mars · 1 min de lecture",
+  "retour": "Le Cabinet",
+  "intro1": "Tu penses peut-être que tu dois publier des réels, des carrousels, des tendances, des astuces…",
+  "intro2": "Et tu te perds. En réalité, tu peux simplifier.",
+  "intro3": "Quand tu es pro du bien-être, il te suffit de créer 3 types de contenus.",
+  "exemple": "Exemple :",
+  "t1": "Le contenu éducatif",
+  "t1s": "Pour expliquer ce que tu fais",
+  "t1l": "expliquer une pratique · répondre à une question · démystifier une idée reçue",
+  "t2": "Le contenu humain",
+  "t2s": "Pour montrer qui tu es",
+  "t2l": "ton quotidien · ton parcours · tes réflexions",
+  "t3": "Le contenu transformation",
+  "t3s": "Pour montrer ce que tu apportes",
+  "t3l": "avant / après · prise de conscience · résultats clients",
+  "c1": "Avec ces 3 types de contenus, tu peux déjà faire 90 % du travail. Pas besoin de faire compliqué.",
+  "c2": "Ce qui fonctionne, c'est ce qui est clair, utile et sincère.",
+  "fin": "Si tu veux apprendre à structurer ton contenu simplement, je peux t'aider.",
+  "action": "Apprendre avec Manon"
+ },
+ "contact": {
+  "titre1": "On parle",
+  "titre2": "de ta com' ?",
+  "texte": "Tu as une question, un projet, ou simplement besoin d'un peu de recul sur ta communication ? Raconte-moi ce qui se passe, et on verra ensemble comment je peux t'aider.",
+  "action": "Remplir le formulaire",
+  "info": "Toute la France · 07 61 11 40 96",
+  "bulle": "Raconte-moi !",
+  "alt": "Manon debout, sourire, mains jointes, sur fond blanc",
+  "form": {
+   "titre": "Ta demande, en trois étapes",
+   "etapes": "Étape {n} sur 3",
+   "e1": "Ce dont tu as besoin",
+   "e2": "Ton entreprise et ton projet",
+   "e3": "Tes coordonnées",
+   "motif": "Motif de ta demande",
+   "m1": "J'ai besoin d'y voir plus clair",
+   "m2": "J'ai besoin d'un coup de main",
+   "m3": "J'ai besoin de déléguer",
+   "m4": "Je ne sais pas encore",
+   "entreprise": "Nom de ton entreprise",
+   "projet": "Raconte-moi ton projet ou ton blocage",
+   "nom": "Prénom et nom",
+   "email": "E-mail",
+   "tel": "Téléphone",
+   "continuer": "Continuer",
+   "retour": "Retour",
+   "envoyer": "C'est parti !",
+   "donnees": "Tes données servent seulement à te répondre. Politique de confidentialité : à compléter.",
+   "recap": "Ta demande",
+   "recapMotif": "Motif",
+   "recapEntreprise": "Entreprise",
+   "recapVide": "pas encore rempli",
+   "envoye": "Demande simulée : rien n'a été envoyé. Sur le site final, elle arrivera chez Manon."
+  },
+  "coord": {
+   "titre": "Ou directement",
+   "tel": "Téléphone",
+   "email": "E-mail",
+   "zone": "Zone",
+   "insta": "Instagram"
+  }
+ }
+}

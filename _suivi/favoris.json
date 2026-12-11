@@ -1,0 +1,491 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures, avec le moment de chaque accueil (ce que le visiteur y voit ou y essaie). Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin, et un moment à soi.",
+ "activite": [
+  "conseil"
+ ],
+ "metier": "consultante communication réseaux sociaux",
+ "besoin": [],
+ "ton": [
+  "chaleureux"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "therapeutedelacom-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "nolanis-maquette",
+   "client": "Agence de communication visuelle à Strasbourg : print et web, espaces publicitaires, publipostage, photo et vidéo, objets publicitaires, sauvegarde en ligne, formation photo",
+   "metier": "agence de communication visuelle",
+   "pourquoi": "Agence de communication : beige, éventail de couleurs, cartes nettes, sommaire des métiers.",
+   "proche": [
+    "même métier"
+   ],
+   "lumiere": "clair",
+   "note_maquette": 86,
+   "en_ligne": "https://nolanis-maquette.vercel.app",
+   "moment": {
+    "nom": "Le repère de calage",
+    "famille": "geste",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur fait tourner le repère de calage de l'imprimeur : plus il tourne vite, plus la photo se décale en quatre couleurs, puis tout se cale.",
+    "comprend": "Il comprend le métier d'une agence qui imprime : quatre passages d'encre à caler au trait près.",
+    "ensuite": "Il peut ensuite demander son devis.",
+    "mecanique": "objet à faire tourner avec élan (souris, doigt, clavier), décalage des quatre couches en WebGL ; module objet-a-faire-tourner",
+    "images": [
+     "moments/nolanis-maquette/debut-1.jpg",
+     "moments/nolanis-maquette/debut-2.jpg"
+    ],
+    "fiche": "sections/nolanis-maquette/debut.json",
+    "video": "medias/nolanis-maquette/debut-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "nolanis-maquette/debut",
+     "note_section": 5,
+     "titre": "Votre agence de communication visuelle à Strasbourg",
+     "capture": "medias/nolanis-maquette/debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "services",
+     "id": "nolanis-maquette/services",
+     "note_section": 4,
+     "titre": "La liasse des épreuves",
+     "capture": "medias/nolanis-maquette/services-p1440.jpg",
+     "video": "medias/nolanis-maquette/services-p720.mp4",
+     "fiche": "sections/nolanis-maquette/services.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "formations",
+     "role": "ouverture",
+     "id": "nolanis-maquette/formations-debut",
+     "note_section": 4,
+     "titre": "Choisir l’image juste",
+     "capture": "medias/nolanis-maquette/formations-debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/formations-debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/formations-debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/formations"
+    },
+    {
+     "page": "contact",
+     "role": "outil-interactif",
+     "id": "nolanis-maquette/contact-devis",
+     "note_section": 4,
+     "titre": "Votre demande, en trois étapes",
+     "capture": "medias/nolanis-maquette/contact-devis-p1440.jpg",
+     "video": "medias/nolanis-maquette/contact-devis-p720.mp4",
+     "fiche": "sections/nolanis-maquette/contact-devis.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/contact"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "services",
+     "id": "nolanis-maquette/services",
+     "note_section": 4,
+     "titre": "La liasse des épreuves",
+     "capture": "medias/nolanis-maquette/services-p1440.jpg",
+     "video": "medias/nolanis-maquette/services-p720.mp4",
+     "fiche": "sections/nolanis-maquette/services.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/nolanis-maquette/debut-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/nolanis-maquette/debut-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "formations",
+     "role": "ouverture",
+     "id": "nolanis-maquette/formations-debut",
+     "note_section": 4,
+     "titre": "Choisir l’image juste",
+     "capture": "medias/nolanis-maquette/formations-debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/formations-debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/formations-debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/formations"
+    },
+    {
+     "page": "contact",
+     "role": "outil-interactif",
+     "id": "nolanis-maquette/contact-devis",
+     "note_section": 4,
+     "titre": "Votre demande, en trois étapes",
+     "capture": "medias/nolanis-maquette/contact-devis-p1440.jpg",
+     "video": "medias/nolanis-maquette/contact-devis-p720.mp4",
+     "fiche": "sections/nolanis-maquette/contact-devis.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/contact"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "observatoire-des-cse-maquette",
+   "client": "observatoire indépendant des relations sociales qui mène des enquêtes auprès des élus de CSE",
+   "metier": "observatoire social et études",
+   "pourquoi": "Observatoire social : crème et bleu marine, ligne de pouls qui traverse la page, graphiques de vraies données.",
+   "proche": [
+    "même activité",
+    "ambiance chaleureux"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 90,
+   "en_ligne": "https://observatoire-des-cse-maquette.vercel.app",
+   "moment": {
+    "nom": "L'anonymiseur",
+    "famille": "derriere-dessous",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur voit la fiche d'un répondant se défaire en petits carrés, qui deviennent des points parmi des milliers d'autres.",
+    "comprend": "Il comprend la promesse d'anonymat, une garantie après l'autre (quatre).",
+    "ensuite": "Il peut ensuite participer à l'enquête.",
+    "mecanique": "section épinglée, fiche découpée en particules sur canvas 2D ; module dissolution-en-particules",
+    "images": [
+     "moments/observatoire-des-cse-maquette/garanties-1.jpg",
+     "moments/observatoire-des-cse-maquette/garanties-2.jpg"
+    ],
+    "fiche": "sections/observatoire-des-cse-maquette/garanties.json",
+    "video": "medias/observatoire-des-cse-maquette/garanties-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "observatoire-des-cse-maquette/haut",
+     "note_section": 4,
+     "titre": "Héros prise de pouls",
+     "capture": "medias/observatoire-des-cse-maquette/haut-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/haut-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/haut.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "observatoire-des-cse-maquette/participer",
+     "note_section": 5,
+     "titre": "Téléphone épinglé du parcours",
+     "capture": "medias/observatoire-des-cse-maquette/participer-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/participer-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/participer.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app"
+    },
+    {
+     "page": "enquete-rps-2026",
+     "role": "ouverture",
+     "id": "observatoire-des-cse-maquette/enquete-rps-2026-phero",
+     "note_section": 3,
+     "titre": "Tête de la page enquête",
+     "capture": "medias/observatoire-des-cse-maquette/enquete-rps-2026-phero-p1440.jpg",
+     "video": null,
+     "fiche": "sections/observatoire-des-cse-maquette/enquete-rps-2026-phero.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app/enquete-rps-2026"
+    },
+    {
+     "page": "resultats",
+     "role": "chiffres",
+     "id": "observatoire-des-cse-maquette/resultats-etude-1",
+     "note_section": 4,
+     "titre": "Bascule avec ou sans syndicat",
+     "capture": "medias/observatoire-des-cse-maquette/resultats-etude-1-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/resultats-etude-1-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/resultats-etude-1.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app/resultats"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "observatoire-des-cse-maquette/haut",
+     "note_section": 4,
+     "titre": "Héros prise de pouls",
+     "capture": "medias/observatoire-des-cse-maquette/haut-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/haut-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/haut.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/observatoire-des-cse-maquette/garanties-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/observatoire-des-cse-maquette/garanties-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "enquete-rps-2026",
+     "role": "ouverture",
+     "id": "observatoire-des-cse-maquette/enquete-rps-2026-phero",
+     "note_section": 3,
+     "titre": "Tête de la page enquête",
+     "capture": "medias/observatoire-des-cse-maquette/enquete-rps-2026-phero-p1440.jpg",
+     "video": null,
+     "fiche": "sections/observatoire-des-cse-maquette/enquete-rps-2026-phero.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app/enquete-rps-2026"
+    },
+    {
+     "page": "resultats",
+     "role": "chiffres",
+     "id": "observatoire-des-cse-maquette/resultats-etude-1",
+     "note_section": 4,
+     "titre": "Bascule avec ou sans syndicat",
+     "capture": "medias/observatoire-des-cse-maquette/resultats-etude-1-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/resultats-etude-1-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/resultats-etude-1.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app/resultats"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "efficience-triathlon-maquette",
+   "client": "coach de triathlon, tests d'effort lactate et stages",
+   "metier": "coach de triathlon",
+   "pourquoi": "Coach de triathlon : bleu nuit et orange, capitales, chiffres de course.",
+   "proche": [],
+   "lumiere": "sombre",
+   "note_maquette": 88,
+   "en_ligne": "https://efficience-triathlon-maquette.vercel.app",
+   "moment": {
+    "nom": "La courbe de lactate",
+    "famille": "outil-utile",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur déplace un curseur le long de la courbe de lactate : le point passe d'une zone d'intensité à l'autre.",
+    "comprend": "Il comprend la méthode du coach : cinq zones, deux seuils, et ce que chaque zone demande au corps.",
+    "ensuite": "Il peut ensuite voir le protocole de test, palier par palier.",
+    "mecanique": "graphique SVG, curseur qui met à jour trois lectures et une phrase ; module courbe-interactive",
+    "images": [
+     "moments/efficience-triathlon-maquette/science-1.jpg",
+     "moments/efficience-triathlon-maquette/science-2.jpg"
+    ],
+    "fiche": "sections/efficience-triathlon-maquette/science.json",
+    "video": "medias/efficience-triathlon-maquette/science-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "efficience-triathlon-maquette/top",
+     "note_section": 4,
+     "titre": "Héros vidéo sous ondes",
+     "capture": "medias/efficience-triathlon-maquette/top-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/top-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/top.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "outil-interactif",
+     "id": "efficience-triathlon-maquette/science",
+     "note_section": 5,
+     "titre": "Courbe interactive à curseur",
+     "capture": "medias/efficience-triathlon-maquette/science-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/science-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/science.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app"
+    },
+    {
+     "page": "stage-triathlon-montagne",
+     "role": "ouverture",
+     "id": "efficience-triathlon-maquette/stage-triathlon-montagne-top",
+     "note_section": 4,
+     "titre": "Héros à profil d'altitude",
+     "capture": "medias/efficience-triathlon-maquette/stage-triathlon-montagne-top-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/stage-triathlon-montagne-top-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/stage-triathlon-montagne-top.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app/stage-triathlon-montagne"
+    },
+    {
+     "page": "test-effort",
+     "role": "étapes",
+     "id": "efficience-triathlon-maquette/test-effort-protocole",
+     "note_section": 4,
+     "titre": "Protocole épinglé palier par palier",
+     "capture": "medias/efficience-triathlon-maquette/test-effort-protocole-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/test-effort-protocole-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/test-effort-protocole.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app/test-effort"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "efficience-triathlon-maquette/top",
+     "note_section": 4,
+     "titre": "Héros vidéo sous ondes",
+     "capture": "medias/efficience-triathlon-maquette/top-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/top-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/top.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/efficience-triathlon-maquette/science-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/efficience-triathlon-maquette/science-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "stage-triathlon-montagne",
+     "role": "ouverture",
+     "id": "efficience-triathlon-maquette/stage-triathlon-montagne-top",
+     "note_section": 4,
+     "titre": "Héros à profil d'altitude",
+     "capture": "medias/efficience-triathlon-maquette/stage-triathlon-montagne-top-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/stage-triathlon-montagne-top-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/stage-triathlon-montagne-top.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app/stage-triathlon-montagne"
+    },
+    {
+     "page": "test-effort",
+     "role": "étapes",
+     "id": "efficience-triathlon-maquette/test-effort-protocole",
+     "note_section": 4,
+     "titre": "Protocole épinglé palier par palier",
+     "capture": "medias/efficience-triathlon-maquette/test-effort-protocole-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/test-effort-protocole-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/test-effort-protocole.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app/test-effort"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "skapelys-maquette",
+   "client": "agence web indépendante à Bourg-en-Bresse : création, refonte, référencement, maintenance et dépannage de sites WordPress pour artisans et commerçants",
+   "metier": "agence web",
+   "pourquoi": "Agence web : bleu nuit et jaune, net et efficace.",
+   "proche": [
+    "activité proche"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 80,
+   "en_ligne": "https://skapelys-maquette.vercel.app",
+   "moment": {
+    "nom": "Le site qui se construit",
+    "famille": "geste",
+    "famille_2": null,
+    "forme": "seul",
+    "voit": "Le visiteur voit le site d'un client se construire dans une fenêtre de navigateur, sur un plan de chantier dont la grille se déforme.",
+    "comprend": "Il comprend ce que fait l'agence : un site monté pièce par pièce, comme un chantier.",
+    "ensuite": "Il peut ensuite voir les offres et leurs prix (One Page 690 €, Sur mesure 990 €).",
+    "mecanique": "grille de plan en WebGL, fenêtre de navigateur dont les blocs se posent, réticule de chantier au pointeur",
+    "images": [
+     "moments/skapelys-maquette/ouverture-1.jpg"
+    ],
+    "fiche": "sections/skapelys-maquette/ouverture.json",
+    "video": null
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "skapelys-maquette/ouverture",
+     "note_section": 3,
+     "titre": "Agence web à Bourg-en-Bresse",
+     "capture": "medias/skapelys-maquette/ouverture-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/ouverture.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "skapelys-maquette/methode",
+     "note_section": 3,
+     "titre": "Comment se passe votre projet ?",
+     "capture": "medias/skapelys-maquette/methode-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/methode.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app"
+    },
+    {
+     "page": "creation-site-web-bourg-en-bresse",
+     "role": "ouverture",
+     "id": "skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture",
+     "note_section": 3,
+     "titre": "Création de site internet à Bourg-en-Bresse",
+     "capture": "medias/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/creation-site-web-bourg-en-bresse"
+    },
+    {
+     "page": "refonte-site-internet-bourg-en-bresse",
+     "role": "outil-interactif",
+     "id": "skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres",
+     "note_section": 4,
+     "titre": "Site vieillissant : ce que la refonte change.",
+     "capture": "medias/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/refonte-site-internet-bourg-en-bresse"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "skapelys-maquette/methode",
+     "note_section": 3,
+     "titre": "Comment se passe votre projet ?",
+     "capture": "medias/skapelys-maquette/methode-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/methode.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/skapelys-maquette/ouverture-1.jpg",
+     "legende": "le moment · 1/1"
+    },
+    {
+     "page": "creation-site-web-bourg-en-bresse",
+     "role": "ouverture",
+     "id": "skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture",
+     "note_section": 3,
+     "titre": "Création de site internet à Bourg-en-Bresse",
+     "capture": "medias/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/creation-site-web-bourg-en-bresse"
+    },
+    {
+     "page": "refonte-site-internet-bourg-en-bresse",
+     "role": "outil-interactif",
+     "id": "skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres",
+     "note_section": 4,
+     "titre": "Site vieillissant : ce que la refonte change.",
+     "capture": "medias/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/refonte-site-internet-bourg-en-bresse"
+    }
+   ]
+  }
+ ]
+}

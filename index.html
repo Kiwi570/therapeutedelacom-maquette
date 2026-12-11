@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manon, Thérapeute de la Com&#39; · la communication qui s&#39;adapte à ton entreprise</title>
+<meta name="description" content="Diagnostic et stratégie, coup de main et formation, ou délégation : Manon accompagne la communication des indépendants, commerçants, artisans et pros du bien-être, partout en France.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://therapeutedelacom-maquette.vercel.app/">
+<style>:root{--fond:#ffffff;--texte:#1c2b2e;--voile-fond:#2f5f6b;--ouverture-fond:#ffffff;--menu-fond:#2f5f6b}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/parkinsans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Parkinsans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Caveat';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Parkinsans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Manon, Thérapeute de la Com&#39;">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Manon, Thérapeute de la Com&#39; · la communication qui s&#39;adapte à ton entreprise">
+<meta property="og:description" content="Diagnostic et stratégie, coup de main et formation, ou délégation : Manon accompagne la communication des indépendants, commerçants, artisans et pros du bien-être, partout en France.">
+<meta property="og:url" content="https://therapeutedelacom-maquette.vercel.app/">
+<meta property="og:image" content="https://therapeutedelacom-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Manon, souriante devant un mur bleu, et le titre « Tu as une entreprise à faire tourner »">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Manon, Thérapeute de la Com'","url":"https://therapeutedelacom-maquette.vercel.app/","telephone":"+33761114096","email":"manon@therapeutedelacom.fr","areaServed":"FR","founder":{"@type":"Person","name":"Manon Bonnet"},"sameAs":["https://www.instagram.com/therapeute_de_la_com/"],"description":"Accompagnement en communication pour les entreprises qui n'ont pas le temps, les ressources ou les compétences en interne : diagnostic et stratégie, accompagnement et formation, délégation de missions."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo.svg" alt="" width="96" height="96" data-ouverture-objet>
+  <p class="ouverture-nom">Manon</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Thérapeute de la com&#39;</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Manon, Thérapeute de la Com&#39;" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="44" height="44"><span class="logo-mots"><span class="logo-nom">Manon</span><span class="logo-sous">Thérapeute de la com&#39;</span></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/qui-je-suis" data-libelle="Qui je suis">Qui je suis</a></li><li><a href="/le-cabinet" data-libelle="Le Cabinet">Le Cabinet</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton entete-bouton" href="/contact" data-libelle="Contact">On parle de ta com&#39; ?</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/accompagnements" class="menu-lien" data-libelle="Accompagnements">Accompagnements</a></li><li style="--i:2"><a href="/qui-je-suis" class="menu-lien" data-libelle="Qui je suis">Qui je suis</a></li><li style="--i:3"><a href="/le-cabinet" class="menu-lien" data-libelle="Le Cabinet">Le Cabinet</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33761114096">Appeler 07 61 11 40 96</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero ecran" id="debut">
+  <div class="hero-texte">
+    <h1 class="hero-titre" data-anime="gsap"><span class="hero-ligne">Tu as une entreprise</span> <span class="hero-ligne">à faire tourner.</span></h1>
+    <p class="hero-sous hero-apparait">Et une communication à gérer.</p>
+    <p class="hero-intro hero-apparait masque-ecran-bas">Pas toujours le temps, les idées ou le recul pour t&#39;en occuper ? Je t&#39;aide à structurer, améliorer et gérer la communication de ton entreprise, selon tes besoins et ton quotidien.</p>
+    <p class="hero-actions hero-apparait">
+      <a href="/contact" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">On parle de ta com&#39; ?</a>
+      <span class="hero-info" data-info-cle>Conseil, formation ou délégation · toute la France</span>
+    </p>
+  </div>
+  <div class="hero-visuel">
+    <span class="hero-anneau" aria-hidden="true"></span>
+    <figure class="media hero-disque" data-prioritaire data-iris-centre="disque" data-effet="respire" style="--cadrage:38% 40%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/accueil-ouverture-mobile-640.webp 640w, /assets/images/accueil-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 86vw, 46vw">
+    <img src="/assets/images/accueil-ouverture-1280.webp" srcset="/assets/images/accueil-ouverture-480.webp 480w, /assets/images/accueil-ouverture-800.webp 800w, /assets/images/accueil-ouverture-1280.webp 1280w" sizes="(max-width: 760px) 86vw, 46vw" alt="Manon, souriante, lunettes rondes, devant un mur bleu" width="1280" height="1280" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+    <span class="hero-plume" aria-hidden="true" data-effet="plume" data-visuel><svg viewBox="0 0 120 200" width="120" height="200"><g class="plume-corps"><path d="M60 8 C 98 40, 104 96, 70 150 C 64 160, 58 168, 54 176 C 50 160, 26 120, 30 80 C 33 46, 46 22, 60 8 Z" fill="#b9d3da"/><path d="M60 14 C 58 60, 56 120, 50 192" fill="none" stroke="#2f5f6b" stroke-width="3" stroke-linecap="round"/><path d="M58 48 L 82 34 M57 70 L 88 56 M56 92 L 86 82 M55 114 L 80 108 M58 52 L 38 40 M57 76 L 34 66 M55 100 L 36 94" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/></g></svg></span>
+  </div>
+</section>
+<section class="ordonnance fond-bleu" id="ordonnance" data-moment>
+  <div class="ordo-grille conteneur">
+    <div class="ordo-gauche">
+      <h2 class="ordo-titre" data-anime="lignes">Qu&#39;est-ce qui coince dans ta com&#39; ?</h2>
+      <p class="ordo-texte" data-anime>Coche ce qui te parle : ton ordonnance s&#39;écrit aussitôt.</p>
+      <ul class="symptomes" aria-label="Ce qui coince">
+        <li style="--i:0"><button type="button" class="symptome" aria-pressed="false" data-symptome="commencer" data-formule="clair" data-terrains="strategie"><span class="case" aria-hidden="true"></span><span>Je ne sais pas par où commencer</span></button></li><li style="--i:1"><button type="button" class="symptome" aria-pressed="false" data-symptome="recul" data-formule="clair" data-terrains="strategie"><span class="case" aria-hidden="true"></span><span>Je manque de recul sur ma com&#39;</span></button></li><li style="--i:2"><button type="button" class="symptome" aria-pressed="false" data-symptome="hasard" data-formule="clair" data-terrains="strategie reseaux"><span class="case" aria-hidden="true"></span><span>Je publie un peu au hasard</span></button></li><li style="--i:3"><button type="button" class="symptome" aria-pressed="false" data-symptome="apprendre" data-formule="main" data-terrains="reseaux canva"><span class="case" aria-hidden="true"></span><span>Je veux apprendre à le faire moi-même</span></button></li><li style="--i:4"><button type="button" class="symptome" aria-pressed="false" data-symptome="bricole" data-formule="main" data-terrains="canva photos"><span class="case" aria-hidden="true"></span><span>Canva, CapCut : je bricole</span></button></li><li style="--i:5"><button type="button" class="symptome" aria-pressed="false" data-symptome="idees" data-formule="main" data-terrains="reseaux photos"><span class="case" aria-hidden="true"></span><span>Je n&#39;ai plus d&#39;idées de contenus</span></button></li><li style="--i:6"><button type="button" class="symptome" aria-pressed="false" data-symptome="temps" data-formule="deleguer" data-terrains="reseaux supports"><span class="case" aria-hidden="true"></span><span>Je n&#39;ai pas le temps</span></button></li><li style="--i:7"><button type="button" class="symptome" aria-pressed="false" data-symptome="abandon" data-formule="deleguer" data-terrains="google site"><span class="case" aria-hidden="true"></span><span>Ma fiche Google et mon site sont à l&#39;abandon</span></button></li>
+      </ul>
+      <a class="ordo-resultat" href="#ordo-papier" data-sans-transition data-resultat data-prefixe="Prescription :" data-vide="Voir mon ordonnance">Voir mon ordonnance</a>
+    </div>
+    <div class="ordo-droite">
+      <article class="papier" id="ordo-papier" data-effet="ordonnance" aria-labelledby="ordo-entete">
+        <header class="papier-tete">
+          <img src="/assets/images/logo.svg" alt="" width="44" height="44">
+          <div>
+            <p class="papier-nom" id="ordo-entete">Ordonnance</p>
+            <p class="papier-qui">Manon · Thérapeute de la com&#39; <span class="papier-date" data-date></span></p>
+          </div>
+        </header>
+        <p class="papier-pour manuscrit">Pour : toi, et ton entreprise</p>
+        <div class="papier-bloc">
+          <p class="papier-label">Symptômes notés</p>
+          <p class="papier-notes manuscrit" data-notes data-vide="En attente de tes symptômes…">En attente de tes symptômes…</p>
+        </div>
+        <div class="papier-bloc">
+          <p class="papier-label">Prescription</p>
+          <ol class="prescriptions">
+            <li class="prescription" data-prescription="clair">
+              <svg class="entoure" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M34 7 C 120 -1, 268 1, 292 24 C 304 44, 272 66, 160 68 C 62 70, 5 61, 5 37 C 5 16, 42 5, 96 4"/></svg>
+              <span class="prescription-nom">Y voir plus clair</span>
+              <span class="prescription-mots">Diagnostic • Conseil • Stratégie</span>
+            </li><li class="prescription" data-prescription="main">
+              <svg class="entoure" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M34 7 C 120 -1, 268 1, 292 24 C 304 44, 272 66, 160 68 C 62 70, 5 61, 5 37 C 5 16, 42 5, 96 4"/></svg>
+              <span class="prescription-nom">Un coup de main</span>
+              <span class="prescription-mots">Accompagnement • Formation • Organisation</span>
+            </li><li class="prescription" data-prescription="deleguer">
+              <svg class="entoure" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M34 7 C 120 -1, 268 1, 292 24 C 304 44, 272 66, 160 68 C 62 70, 5 61, 5 37 C 5 16, 42 5, 96 4"/></svg>
+              <span class="prescription-nom">Déléguer</span>
+              <span class="prescription-mots">Création de contenu • Missions ponctuelles • Renfort communication</span>
+            </li>
+          </ol>
+        </div>
+        <div class="papier-bloc papier-bloc--terrains">
+          <p class="papier-label">À travailler</p>
+          <p class="papier-terrains manuscrit" data-terrains-liste>—</p>
+        </div>
+        <p class="papier-posologie">Posologie : un premier échange, pour en parler.</p>
+        <div class="papier-tampon" aria-hidden="true" data-tampon><svg viewBox="0 0 140 140" width="140" height="140"><defs><path id="tampon-cercle" d="M70 70 m -48 0 a 48 48 0 1 1 96 0 a 48 48 0 1 1 -96 0"/></defs><g fill="none" stroke="currentColor"><circle cx="70" cy="70" r="64" stroke-width="4"/><circle cx="70" cy="70" r="36" stroke-width="2.5"/></g><text font-size="13.5" font-weight="800" letter-spacing="2.2" fill="currentColor"><textPath href="#tampon-cercle">MANON · THÉRAPEUTE DE LA COM' ·</textPath></text><path d="M70 46 C 84 58, 84 76, 72 92 C 70 95, 69 97, 68 99 C 66 92, 58 80, 60 66 C 61 57, 65 50, 70 46 Z" fill="currentColor"/></svg></div>
+        <p class="papier-actions">
+          <a class="bouton" href="/contact?motif=pas-encore#demande" data-libelle="Contact" data-ordo-lien data-base="/contact">Envoyer ma demande</a>
+          <a href="/accompagnements" class="lien-fleche" data-libelle="Accompagnements">Voir les trois accompagnements</a>
+        </p>
+        <p class="visuellement-cache" role="status" aria-live="polite" data-annonce data-modele="Prescription : {formule}." data-vide="Aucun symptôme coché."></p>
+      </article>
+    </div>
+  </div>
+  <script type="application/json" data-noms-terrains>{"strategie":"Stratégie","reseaux":"Réseaux sociaux","site":"Site internet","google":"Google My Business","photos":"Photos & Vidéos","supports":"Supports de communication","canva":"Canva & CapCut"}</script>
+  <script type="application/json" data-noms-formules>{"clair":"Y voir plus clair","main":"Un coup de main","deleguer":"Déléguer"}</script>
+</section>
+<section class="manon" id="manon">
+  <div class="manon-grille conteneur">
+    <figure class="media manon-photo" data-anime="rideau" style="--cadrage:35% 30%">
+  <picture>
+    <img src="/assets/images/accueil-manon-784.webp" srcset="/assets/images/accueil-manon-480.webp 480w, /assets/images/accueil-manon-640.webp 640w, /assets/images/accueil-manon-784.webp 784w" sizes="(max-width: 760px) 100vw, 42vw" alt="Manon, assise devant une étagère, sourire aux lèvres" width="784" height="980" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="manon-texte">
+      <h2 data-anime="lignes">Hello, moi c&#39;est Manon</h2>
+      <p class="manon-sous" data-anime>La Thérapeute de la Com&#39; derrière tout ça.</p>
+      <p data-anime>Diplômée d&#39;un master en communication/marketing et forte de 7 ans d&#39;expérience comme responsable communication, j&#39;accompagne les entreprises qui n&#39;ont pas forcément le temps, les ressources ou les compétences en interne pour gérer leur communication.</p>
+      <p data-anime>J&#39;aime découvrir de nouveaux métiers, comprendre le quotidien des entrepreneurs et trouver des solutions concrètes, adaptées à leur réalité.</p>
+      <ul class="manon-reperes" data-anime="cascade">
+        <li><span class="repere-grand"><span data-compteur="7">7</span></span><span>ans comme responsable communication</span></li>
+        <li><span class="repere-grand">Master</span><span>en communication et marketing</span></li>
+      </ul>
+      <p class="manon-pied">
+        <span class="signature manuscrit" data-effet="signature" aria-hidden="true">Manon</span>
+        <a href="/qui-je-suis" class="lien-fleche" data-libelle="Qui je suis">Mon parcours</a>
+      </p>
+    </div>
+  </div>
+</section>
+<section class="terrains fond-profond" id="terrains">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Mes terrains de jeu</h2>
+    <p class="terrains-texte" data-anime>De la stratégie aux outils du quotidien : là où je mets les mains dans ta com&#39;.</p>
+    <ul class="etiquettes" data-visuel>
+      <li class="etiquette" style="--i:0"><span class="etiquette-icone" aria-hidden="true"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="9"/><circle cx="24" cy="24" r="2.5" class="plein"/><path d="M24 24 L 40 8 M34 8 h6 v6"/></svg></span><span>Stratégie</span></li><li class="etiquette" style="--i:1"><span class="etiquette-icone" aria-hidden="true"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="5" width="26" height="38" rx="6"/><path d="M19 37 h10"/><path d="M24 15 c-3-4-9-1-7 4 c1 3 7 7 7 7 s6-4 7-7 c2-5-4-8-7-4z" class="plein"/></svg></span><span>Réseaux sociaux</span></li><li class="etiquette" style="--i:2"><span class="etiquette-icone" aria-hidden="true"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="9" width="38" height="30" rx="4"/><path d="M5 17 h38"/><circle cx="10" cy="13" r="1.4" class="plein"/><circle cx="14.5" cy="13" r="1.4" class="plein"/><path d="M12 25 h14 M12 31 h22"/></svg></span><span>Site internet</span></li><li class="etiquette" style="--i:3"><span class="etiquette-icone" aria-hidden="true"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 43 C 24 43, 10 30, 10 19 a14 14 0 0 1 28 0 C 38 30, 24 43, 24 43 z"/><circle cx="24" cy="19" r="5"/></svg></span><span>Google My Business</span></li><li class="etiquette" style="--i:4"><span class="etiquette-icone" aria-hidden="true"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="13" width="38" height="26" rx="5"/><path d="M16 13 l3-5 h10 l3 5"/><circle cx="24" cy="26" r="7"/></svg></span><span>Photos &amp; Vidéos</span></li><li class="etiquette" style="--i:5"><span class="etiquette-icone" aria-hidden="true"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6 h20 l8 8 v28 h-28 z"/><path d="M30 6 v8 h8"/><path d="M16 22 h16 M16 28 h16 M16 34 h10"/></svg></span><span>Supports de communication</span></li><li class="etiquette" style="--i:6"><span class="etiquette-icone" aria-hidden="true"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 40 L 30 18"/><path d="M30 18 l6-6 a3 3 0 0 1 4 4 l-6 6 z" class="plein"/><circle cx="14" cy="14" r="5"/><path d="M33 33 l8 4 l-8 4 z" class="plein"/></svg></span><span>Canva &amp; CapCut</span></li>
+    </ul>
+  </div>
+</section>
+<section class="temoignages" id="temoignages">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Ce que l&#39;on dit de moi…</h2>
+    <div class="temoins">
+      <figure class="temoin temoin--1" data-anime>
+        <span class="temoin-bouee" aria-hidden="true" data-effet="bouee" data-visuel><svg viewBox="0 0 120 120" width="120" height="120"><g class="bouee-corps"><circle cx="60" cy="60" r="44" fill="none" stroke="#d76436" stroke-width="22"/><circle cx="60" cy="60" r="44" fill="none" stroke="#ffffff" stroke-width="22" stroke-dasharray="23 46.1" stroke-dashoffset="11"/><circle cx="60" cy="60" r="55" fill="none" stroke="#1c2b2e" stroke-width="2"/><circle cx="60" cy="60" r="33" fill="none" stroke="#1c2b2e" stroke-width="2"/></g></svg></span>
+        <blockquote>
+          <p class="temoin-extrait">«&nbsp;Manon a été ma bouée.&nbsp;»</p>
+          <details class="temoin-complet">
+            <summary>Lire tout le témoignage</summary>
+            <p>J&#39;ai rencontré Manon fin printemps 2025.</p><p>J&#39;étais sous l&#39;eau niveau communication réseaux sociaux et il me fallait de l&#39;aide.</p><p>Manon a été ma bouée.</p><p>A l&#39;écoute, avec une belle énergie, de bons conseils et avec franchise, elle s&#39;est adaptée à mon univers et à ma personne.</p><p>Aujourd&#39;hui, je remercie Manon et même si le chemin continue, je sais que si j&#39;ai besoin, je ferai de nouveau appel à elle.</p><p>Merci Manon</p>
+          </details>
+        </blockquote>
+        <figcaption>Marie Ba</figcaption>
+      </figure><figure class="temoin temoin--2" data-anime>
+        <blockquote>
+          <p class="temoin-extrait">«&nbsp;Je recommande les yeux fermés.&nbsp;»</p>
+          <details class="temoin-complet">
+            <summary>Lire tout le témoignage</summary>
+            <p>Ce que j&#39;ai particulièrement apprécié dans l&#39;accompagnement de Manon, c&#39;est sa douceur, sa bienveillance et son écoute sincère. Elle cherche avant tout à comprendre, sans jamais imposer une solution toute faite.</p><p>Son approche humaine et sa vision très juste de la communication m&#39;ont permis de prendre du recul sur la pression que je me mettais et d&#39;y voir beaucoup plus clair.</p><p>Aujourd&#39;hui, je sais mieux dans quelle direction aller et comment aborder ma communication de manière plus sereine.</p><p>Travailler avec Manon, c&#39;est avancer avec une professionnelle compétente, profondément humaine et à l&#39;écoute. Je recommande les yeux fermés.</p>
+          </details>
+        </blockquote>
+        <figcaption>Marie Bo</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="cabinet-accueil fond-bleu" id="cabinet">
+  <div class="conteneur cabinet-grille">
+    <div class="cabinet-tete">
+      <h2 data-anime="lignes">Le Cabinet</h2>
+      <p data-anime>Mes ressources pour clarifier ta communication, organiser ton contenu et être visible simplement en ligne.</p>
+      <p data-anime><a href="/le-cabinet" class="bouton bouton--encre" data-libelle="Le Cabinet">Ouvrir le Cabinet</a></p>
+    </div>
+    <ul class="articles" data-anime="cascade">
+      <li class="article-carte" data-survol="incline">
+        <a href="/le-cabinet/3-types-de-contenus" data-libelle="3 types de contenus">
+          <figure class="media article-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/article-contenus-1168.webp" srcset="/assets/images/grok/article-contenus-480.webp 480w, /assets/images/grok/article-contenus-640.webp 640w, /assets/images/grok/article-contenus-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 28vw" alt="Un carnet ouvert, un cadre photo vide et une jeune pousse sur une table bleu clair" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <span class="article-titre">3 types de contenus à faire quand tu es pro du bien-être</span>
+          <span class="article-resume">Éducatif, humain, transformation : trois familles suffisent à couvrir l&#39;essentiel.</span>
+        </a>
+      </li>
+      <li class="article-carte" data-survol="incline">
+        <a href="/le-cabinet#ressources" data-libelle="Le Cabinet">
+          <figure class="media article-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/article-scan-1168.webp" srcset="/assets/images/grok/article-scan-480.webp 480w, /assets/images/grok/article-scan-640.webp 640w, /assets/images/grok/article-scan-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 28vw" alt="Une loupe et un petit sablier sur un bureau blanc" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <span class="article-titre">Le scan express avant de publier : vérifie ton contenu en 30 secondes</span>
+          <span class="article-resume">Une checklist simple à passer avant chaque publication.</span>
+        </a>
+      </li>
+    </ul>
+    <p class="cabinet-insta" data-anime><a href="https://www.instagram.com/therapeute_de_la_com/" target="_blank" rel="noopener">Et chaque semaine, une séance du Cabinet sur Instagram. <span>@therapeute_de_la_com</span></a></p>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <figure class="media appel-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/appel-fond-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/appel-fond-1280.webp" srcset="/assets/images/grok/appel-fond-640.webp 640w, /assets/images/grok/appel-fond-1280.webp 1280w, /assets/images/grok/appel-fond-1920.webp 1920w" sizes="100vw" alt="Mur bleu à chevrons baigné de soleil" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="appel-carte" data-anime>
+    <h2><span class="appel-l1">Bon, assez parlé de moi.</span> <span class="appel-l2">Et si on parlait de toi ?</span></h2>
+    <p>Tu as une question, un projet, ou simplement besoin d&#39;un peu de recul sur ta communication ? Raconte-moi ce qui se passe, et on verra ensemble comment je peux t&#39;aider.</p>
+    <p class="appel-actions">
+      <a href="/contact#demande" class="bouton" data-libelle="Contact" data-survol="magnetique">C&#39;est parti !</a>
+      <a class="appel-tel" href="tel:+33761114096">07 61 11 40 96</a>
+    </p>
+    <p class="appel-conviction">La communication qui s&#39;adapte à ton entreprise. Pas l&#39;inverse.</p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="" width="64" height="64">
+      <p class="pied-nom">Manon<span>Thérapeute de la com&#39;</span></p>
+      <p class="pied-conviction">La communication qui s&#39;adapte à ton entreprise. Pas l&#39;inverse.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Coordonnées</p>
+      <p><a href="tel:+33761114096">07 61 11 40 96</a><br><a href="mailto:manon@therapeutedelacom.fr">manon@therapeutedelacom.fr</a><br>Toute la France</p>
+      <p><a href="https://www.instagram.com/therapeute_de_la_com/" target="_blank" rel="noopener">Suis-moi sur Instagram</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/qui-je-suis" data-libelle="Qui je suis">Qui je suis</a></li><li><a href="/le-cabinet" data-libelle="Le Cabinet">Le Cabinet</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>Maquette de démonstration : formulaire simulé, rien n&#39;est envoyé.</p><p>© 2026 Manon, Thérapeute de la Com&#39;</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33761114096">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">On parle de ta com&#39; ?</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,557 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.introuvable-carte > p:nth-of-type(3) > a.bouton « Revenir à l'accueil »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/accompagnements",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "div.conteneur.acc-tete-grille > div > p.acc-actions:nth-of-type(2) > a.bouton « On parle de ta com' ? »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "3.64:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.demande-grille > form.formulaire.etapes > ol.etapes-fil > li.actif:nth-of-type(1) « 1 »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#seance « UNE SÉANCE PAR SEMAINE Chaque semaine, une séance  »",
+      "etape": "mesures",
+      "page": "/le-cabinet",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.seance-grille > ul.fiches > li.fiche.fiche--1:nth-of-type(1) > span.fiche-titre:nth-of-type(1) « LE TEST DES 10 SECONDES »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#seance « UNE SÉANCE PAR SEMAINE Chaque semaine, une séance  »",
+      "etape": "mesures",
+      "page": "/le-cabinet",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.seance-grille > ul.fiches > li.fiche.fiche--1:nth-of-type(1) > span.fiche-texte:nth-of-type(2) « Ton profil ou ton site : est-ce qu'on comprend ce  »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/le-cabinet/3-types-de-contenus",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "div.conteneur.art-tete-grille > div > p:nth-of-type(3) > a.bouton « Lire l'article »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#types « 1 LE CONTENU ÉDUCATIF Pour expliquer ce que tu fai »",
+      "etape": "mesures",
+      "page": "/le-cabinet/3-types-de-contenus",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#types > ol.conteneur.types-liste > li.type.type--1:nth-of-type(1) > span.type-num « 1 »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#types « 1 LE CONTENU ÉDUCATIF Pour expliquer ce que tu fai »",
+      "etape": "mesures",
+      "page": "/le-cabinet/3-types-de-contenus",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#types > ol.conteneur.types-liste > li.type.type--3:nth-of-type(3) > span.type-num « 3 »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "aucun élément data-effet (bibliothèque : data-anime=\"lignes|mots|lettres|cascade|rideau\", data-fx ; ou petite animation du projet marquée data-effet)",
+      "etape": "mouvement",
+      "page": "/qui-je-suis",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin.qui-fin.fond-bleu",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "effet du plan absent",
+      "detail": "« pastilles » : aucun élément data-effet=\"pastilles\"",
+      "etape": "mouvement",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "effet du plan absent",
+      "detail": "« etiquettes » : aucun élément data-effet=\"etiquettes\"",
+      "etape": "mouvement",
+      "lieux": [
+        ""
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/accompagnements",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "div.conteneur.acc-tete-grille > div > p.acc-actions:nth-of-type(2) > span.acc-info « Chaque accompagnement se chiffre après un premier  »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/accompagnements",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#tarif « ET LE TARIF ? Pas de grille toute faite : chaque a »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ct-tete-grille > div:nth-of-type(1) > p.ct-actions:nth-of-type(2) > span.ct-info « Toute la France · 07 61 11 40 96 »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#demande « TA DEMANDE, EN TROIS ÉTAPES 1 2 3 Étape 1 sur 3 CE »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/le-cabinet",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.cab-tete-texte > p.cab-actions:nth-of-type(2) > span.cab-info « Et une séance chaque semaine sur Instagram »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/le-cabinet",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#seance « UNE SÉANCE PAR SEMAINE Chaque semaine, une séance  »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/le-cabinet/3-types-de-contenus",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#intro « Tu penses peut-être que tu dois publier des réels, »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/le-cabinet/3-types-de-contenus",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#fin « Avec ces 3 types de contenus, tu peux déjà faire 9 »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/le-cabinet/3-types-de-contenus",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li.type.type--1:nth-of-type(1) > div.type-texte > p:nth-of-type(2) > strong « Exemple : »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/le-cabinet/3-types-de-contenus",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li.type.type--2:nth-of-type(2) > div.type-texte > p:nth-of-type(2) > strong « Exemple : »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/le-cabinet/3-types-de-contenus",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li.type.type--3:nth-of-type(3) > div.type-texte > p:nth-of-type(2) > strong « Exemple : »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/qui-je-suis",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#conviction « LA COMMUNICATION DOIT S'ADAPTER À TON ENTREPRISE.  »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/qui-je-suis",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#temoignage « CE QU'EN DIT MARIE BO Ce que j'ai particulièrement »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/qui-je-suis",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#fin « ET TOI, QU'EST-CE QUI SE PASSE DANS TA COM' ? Raco »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour arrière : changement brusque",
+      "detail": "à 67 ms (différence 32 %) (films/retour-arrière-1366.png)",
+      "etape": "films",
+      "page": "/accompagnements",
+      "taille": "1366×768",
+      "mode": "retour arrière",
+      "lieux": [
+        "1366×768 retour arrière"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 66 ms (différence 33 %) (films/retour-avant-1366.png)",
+      "etape": "films",
+      "page": "/qui-je-suis",
+      "taille": "1366×768",
+      "mode": "retour avant",
+      "lieux": [
+        "1366×768 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour arrière : changement brusque",
+      "detail": "à 86 ms (différence 27 %) (films/retour-arrière-390.png)",
+      "etape": "films",
+      "page": "/accompagnements",
+      "taille": "390×844",
+      "mode": "retour arrière",
+      "lieux": [
+        "390×844 retour arrière"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 78 ms (différence 26 %) (films/retour-avant-390.png)",
+      "etape": "films",
+      "page": "/qui-je-suis",
+      "taille": "390×844",
+      "mode": "retour avant",
+      "lieux": [
+        "390×844 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (9.1 %), voir comparaisons/rechargement-accompagnements-*.png",
+      "etape": "parcours",
+      "page": "/accompagnements",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "fil-etapes : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ol.etapes-fil",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "fiches : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/le-cabinet",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ul.fiches",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "objet d’ouverture": 6,
+    "intro vers l’objet": 1,
+    "moment de l’accueil": 1,
+    "mesures": 36,
+    "films d’ouverture": 10,
+    "films de transition": 10,
+    "bords de l’écran": 5,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 6,
+    "liens et boutons": 6,
+    "liens profonds": 9,
+    "liens vers la page en cours": 5,
+    "changements de hauteur": 4,
+    "fluidité": 10,
+    "défilement selon l’appareil": 5,
+    "mouvement": 10,
+    "effets du plan": 12,
+    "souris immobile": 2,
+    "vitesse": 5,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 6 étape(s) notée(s), 28 min de travail pour 35 min de budget, 4 min d’attente de l’utilisateur.",
+    "Audit rapide : étapes lourdes sur /accompagnements, /contact, /le-cabinet, /le-cabinet/3-types-de-contenus, /qui-je-suis.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Ouverture /accompagnements (1366×768) : 2474 ms depuis le premier octet",
+    "film de l'ouverture /accompagnements 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /contact (1366×768) : 2451 ms depuis le premier octet",
+    "Ouverture /le-cabinet (1366×768) : 2510 ms depuis le premier octet",
+    "Ouverture /le-cabinet/3-types-de-contenus (1366×768) : 2493 ms depuis le premier octet",
+    "Ouverture /qui-je-suis (1366×768) : 2511 ms depuis le premier octet",
+    "Ouverture /accompagnements (390×844) : 2443 ms depuis le premier octet",
+    "Ouverture /contact (390×844) : 2484 ms depuis le premier octet",
+    "Ouverture /le-cabinet (390×844) : 2444 ms depuis le premier octet",
+    "Ouverture /le-cabinet/3-types-de-contenus (390×844) : 2525 ms depuis le premier octet",
+    "Ouverture /qui-je-suis (390×844) : 2521 ms depuis le premier octet",
+    "Bords de l’écran : 401 images d’intro, 12 de voile et 124 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Changements de hauteur /contact : aucun effet ScrollTrigger, rien à recalculer.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran /accompagnements : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /le-cabinet : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /le-cabinet/3-types-de-contenus : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /qui-je-suis : aucune section épinglée ou plein écran.",
+    "Fluidité /accompagnements 1366×768 (molette) : 0 % d'images lentes sur 227, tâche la plus longue 0 ms",
+    "Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 129, tâche la plus longue 0 ms",
+    "Fluidité /le-cabinet 1366×768 (molette) : 0 % d'images lentes sur 181, tâche la plus longue 0 ms",
+    "Fluidité /le-cabinet/3-types-de-contenus 1366×768 (molette) : 0 % d'images lentes sur 179, tâche la plus longue 0 ms",
+    "Fluidité /qui-je-suis 1366×768 (molette) : 0 % d'images lentes sur 228, tâche la plus longue 0 ms",
+    "Fluidité /accompagnements 390×844 (doigt) : 0 % d'images lentes sur 1335, tâche la plus longue 0 ms",
+    "Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1414, tâche la plus longue 0 ms",
+    "Fluidité /le-cabinet 390×844 (doigt) : 0 % d'images lentes sur 1342, tâche la plus longue 0 ms",
+    "Fluidité /le-cabinet/3-types-de-contenus 390×844 (doigt) : 0 % d'images lentes sur 1351, tâche la plus longue 0 ms",
+    "Fluidité /qui-je-suis 390×844 (doigt) : 0 % d'images lentes sur 1364, tâche la plus longue 0 ms",
+    "mouvement /accompagnements 1366×768 : 6 section(s) sur 6 bougent au défilement",
+    "mouvement /contact 1366×768 : 2 section(s) sur 2 bougent au défilement",
+    "mouvement /le-cabinet 1366×768 : 4 section(s) sur 4 bougent au défilement",
+    "mouvement /le-cabinet/3-types-de-contenus 1366×768 : 4 section(s) sur 4 bougent au défilement",
+    "mouvement /qui-je-suis 1366×768 : 5 section(s) sur 6 bougent au défilement",
+    "mouvement /accompagnements 390×844 : 6 section(s) sur 6 bougent au défilement",
+    "mouvement /contact 390×844 : 2 section(s) sur 2 bougent au défilement",
+    "mouvement /le-cabinet 390×844 : 4 section(s) sur 4 bougent au défilement",
+    "mouvement /le-cabinet/3-types-de-contenus 390×844 : 4 section(s) sur 4 bougent au défilement",
+    "mouvement /qui-je-suis 390×844 : 5 section(s) sur 6 bougent au défilement",
+    "Vitesse /accompagnements : 0.41 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /contact : 0.27 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /le-cabinet : 0.32 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /le-cabinet/3-types-de-contenus : 0.43 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /qui-je-suis : 0.30 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": []
+}

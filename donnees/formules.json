@@ -1,0 +1,5 @@
+[
+  { "id": "clair", "titre": { "fr": "J'ai besoin d'y voir plus clair" }, "court": { "fr": "Y voir plus clair" }, "texte": { "fr": "On fait le point sur ta communication, on identifie tes priorités et on construit une stratégie adaptée à ton entreprise." }, "mots": { "fr": ["Diagnostic", "Conseil", "Stratégie"] }, "bouton": { "fr": "Faire le point avec Manon" } },
+  { "id": "main", "titre": { "fr": "J'ai besoin d'un coup de main" }, "court": { "fr": "Un coup de main" }, "texte": { "fr": "On travaille ensemble pour mettre en place tes projets, mieux t'organiser et gagner en autonomie." }, "mots": { "fr": ["Accompagnement", "Formation", "Organisation"] }, "bouton": { "fr": "Demander ce coup de main" } },
+  { "id": "deleguer", "titre": { "fr": "J'ai besoin de déléguer" }, "court": { "fr": "Déléguer" }, "texte": { "fr": "Je prends le relais sur une mission précise ou une partie de ta communication, ponctuellement ou sur plusieurs mois." }, "mots": { "fr": ["Création de contenu", "Missions ponctuelles", "Renfort communication"] }, "bouton": { "fr": "Confier une mission" } }
+]

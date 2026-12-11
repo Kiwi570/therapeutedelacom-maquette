@@ -1,0 +1,93 @@
+{
+  "client": "Thérapeute de la Com'",
+  "activite": "conseil",
+  "direction": "A · La consultation",
+  "date": "2026-12-11T12:35:38.547Z",
+  "images": [
+    {
+      "nom": "cabinet-ouverture",
+      "fichier": "cabinet-ouverture.jpg",
+      "page": "Le Cabinet (ressources)",
+      "emplacement": "Ouverture de la page Le Cabinet",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [
+        "mains en trop",
+        "texte parasite"
+      ],
+      "consigne": "A single deep terracotta-orange velvet armchair standing against a soft dusty light blue wall, a small round white side table next to it holding a closed fuchsia pink notebook and a white ceramic cup of tea, a large green plant leaf entering the frame on the right, the left half of the image calm and empty, playful and welcoming, like the waiting room of a friendly consultant, nobody in the room. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, bright, cheerful and warm mood, palette of warm terracotta orange, soft dusty light blue, clean white and a touch of fuchsia pink, soft natural daylight from a large window, tactile matte paper, cork, painted wood, velvet and ceramic, set in a light, modern and slightly playful home office on a bright spring morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "cabinet-ouverture-mobile",
+      "fichier": "cabinet-ouverture-mobile.jpg",
+      "page": "Le Cabinet (ressources)",
+      "emplacement": "Ouverture de la page Le Cabinet, version téléphone",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "Vertical composition: a single deep terracotta-orange velvet armchair seen from the front against a soft dusty light blue wall, in the lower half of the frame, a small round white side table with a closed fuchsia pink notebook and a white ceramic cup, the upper half of the image an empty calm light blue wall, nobody in the room. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, bright, cheerful and warm mood, palette of warm terracotta orange, soft dusty light blue, clean white and a touch of fuchsia pink, soft natural daylight from a large window, tactile matte paper, cork, painted wood, velvet and ceramic, set in a light, modern and slightly playful home office on a bright spring morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "article-contenus",
+      "fichier": "article-contenus.jpg",
+      "page": "Le Cabinet (ressources)",
+      "emplacement": "Carte de l'article « 3 types de contenus »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "Top-down view of three objects neatly spaced on a soft light blue table: an open blank notebook with a pencil, an empty white instant-photo frame, and a small terracotta pot with a young green sprout, lots of breathing space around them, nothing written anywhere. Landscape composition, aspect ratio 3:2, the lower third stays dark and simple for text overlay. Cinematic editorial photograph, bright, cheerful and warm mood, palette of warm terracotta orange, soft dusty light blue, clean white and a touch of fuchsia pink, soft natural daylight from a large window, tactile matte paper, cork, painted wood, velvet and ceramic, set in a light, modern and slightly playful home office on a bright spring morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "article-scan",
+      "fichier": "article-scan.jpg",
+      "page": "Le Cabinet (ressources)",
+      "emplacement": "Carte de l'article « Le scan express avant de publier »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Top-down view of a brass magnifying glass and a small hourglass with orange sand on a clean white desk, a few blank square sticky notes in terracotta orange and light blue scattered around, a sense of a quick careful check, nothing written anywhere. Landscape composition, aspect ratio 3:2, the lower third stays dark and simple for text overlay. Cinematic editorial photograph, bright, cheerful and warm mood, palette of warm terracotta orange, soft dusty light blue, clean white and a touch of fuchsia pink, soft natural daylight from a large window, tactile matte paper, cork, painted wood, velvet and ceramic, set in a light, modern and slightly playful home office on a bright spring morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "appel-fond",
+      "fichier": "appel-fond.jpg",
+      "page": "Accueil",
+      "emplacement": "Fond de l'appel final « Et si on parlait de toi ? »",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Close view of a wall covered with deep cobalt blue herringbone-textured wallpaper, warm afternoon sunlight falling diagonally across it with the soft shadow of a large leafy plant, the left two thirds of the image calm and evenly lit, no furniture, no frame, nothing written. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, bright, cheerful and warm mood, palette of warm terracotta orange, soft dusty light blue, clean white and a touch of fuchsia pink, soft natural daylight from a large window, tactile matte paper, cork, painted wood, velvet and ceramic, set in a light, modern and slightly playful home office on a bright spring morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "page-404.jpg",
+      "page": "404",
+      "emplacement": "Haut de la page 404",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "An empty terracotta-orange velvet armchair in a bright room with a soft light blue wall, a pair of round tortoiseshell glasses left on the seat, the consultation seems over, gentle and slightly funny mood, the left half of the image calm and empty, nobody in the room. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, bright, cheerful and warm mood, palette of warm terracotta orange, soft dusty light blue, clean white and a touch of fuchsia pink, soft natural daylight from a large window, tactile matte paper, cork, painted wood, velvet and ceramic, set in a light, modern and slightly playful home office on a bright spring morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

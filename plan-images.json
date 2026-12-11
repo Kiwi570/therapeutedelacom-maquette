@@ -1,0 +1,207 @@
+[
+ {
+  "source": "recu/logo.png",
+  "nom": "logo-complet",
+  "role": "logo",
+  "alt": "Manon, Thérapeute de la com'"
+ },
+ {
+  "source": "recu/parle-ta-com.jpg",
+  "nom": "accueil-ouverture",
+  "role": "ouverture",
+  "ratio": "1:1",
+  "cadrage": [
+   38,
+   36
+  ],
+  "beaute": 5,
+  "alt": "Manon, souriante, lunettes rondes, devant un mur bleu",
+  "page": "accueil",
+  "largeurs": [
+   480,
+   800,
+   1280
+  ]
+ },
+ {
+  "source": "recu/manon-therapeute-com-accompagnement.jpg",
+  "nom": "accueil-manon",
+  "role": "portrait",
+  "ratio": "4:5",
+  "cadrage": [
+   52,
+   38
+  ],
+  "beaute": 5,
+  "alt": "Manon, assise devant une étagère, sourire aux lèvres"
+ },
+ {
+  "source": "recu/communication-gerer.png",
+  "nom": "manon-ouverture",
+  "role": "ouverture",
+  "mobile": true,
+  "zone_texte": "haut",
+  "cadrage": [
+   38,
+   42
+  ],
+  "beaute": 4,
+  "alt": "Manon rit devant son ordinateur, mur bleu à chevrons",
+  "page": "manon"
+ },
+ {
+  "source": "recu/j-ai-besoin-y-2.png",
+  "nom": "formule-clair",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "beaute": 4,
+  "alt": "Carnet fuchsia, stylo Manon, souris et tasse à pois sur un sous-main en liège"
+ },
+ {
+  "source": "recu/j-ai-besoin-y.jpg",
+  "nom": "formule-main",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   58,
+   38
+  ],
+  "beaute": 4,
+  "alt": "Manon en robe fuchsia, une tablette à la main",
+  "page": "accompagnements"
+ },
+ {
+  "source": "recu/j-ai-besoin-deleguer.jpg",
+  "nom": "formule-deleguer",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   38,
+   38
+  ],
+  "beaute": 4,
+  "alt": "Manon en chemisier fleuri, au travail sur son ordinateur"
+ },
+ {
+  "source": "recu/pink-poppy-flowers.jpg",
+  "nom": "contact-portrait",
+  "role": "portrait",
+  "ratio": "4:5",
+  "cadrage": [
+   48,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Manon debout, sourire, mains jointes, sur fond blanc",
+  "page": "contact",
+  "largeurs": [
+   480,
+   640
+  ]
+ },
+ {
+  "source": "recu/1-contenu-educatif-expliquer.png",
+  "nom": "exemple-educatif",
+  "role": "vignette",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Exemple de contenu éducatif : un visuel sur des postures de yoga prénatal"
+ },
+ {
+  "source": "recu/2-contenu-humain-montrer.png",
+  "nom": "exemple-humain",
+  "role": "vignette",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Exemple de contenu humain : un portrait sous le titre « Qui suis-je ? »"
+ },
+ {
+  "source": "recu/3-contenu-transformation-montrer.png",
+  "nom": "exemple-transformation",
+  "role": "vignette",
+  "ratio": "4:5",
+  "beaute": 3,
+  "alt": "Exemple de contenu transformation : « Vos mots doux » sur fond de confettis"
+ },
+ {
+  "source": "recu/grok/cabinet-ouverture.jpg",
+  "nom": "grok/cabinet-ouverture",
+  "role": "ouverture",
+  "page": "cabinet",
+  "emplacement": "Ouverture de la page Le Cabinet",
+  "priorite": "Indispensable",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "alt": "Fauteuil en velours orange devant un mur bleu clair, carnet et tasse sur une petite table",
+  "gabarit": "lieu",
+  "consigne_scene": "A single deep terracotta-orange velvet armchair standing against a soft dusty light blue wall, a small round white side table next to it holding a closed fuchsia pink notebook and a white ceramic cup of tea, a large green plant leaf entering the frame on the right, the left half of the image calm and empty, playful and welcoming, like the waiting room of a friendly consultant, nobody in the room.",
+  "beaute": 4,
+  "source_mobile": "recu/grok/cabinet-ouverture-mobile.jpg",
+  "cadrage": [
+   62,
+   60
+  ]
+ },
+ {
+  "source": "recu/grok/article-contenus-net.jpg",
+  "nom": "grok/article-contenus",
+  "role": "carte-service",
+  "page": "article-contenus",
+  "emplacement": "Carte de l'article « 3 types de contenus »",
+  "priorite": "Conseillée",
+  "zone_texte": "bas",
+  "alt": "Trois objets sur une table bleu clair : un carnet ouvert, un cadre photo vide, une jeune pousse en pot",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Top-down view of three objects neatly spaced on a soft light blue table: an open blank notebook with a pencil, an empty white instant-photo frame, and a small terracotta pot with a young green sprout, lots of breathing space around them, nothing written anywhere.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/article-scan-net.jpg",
+  "nom": "grok/article-scan",
+  "role": "carte-service",
+  "page": "Le Cabinet (ressources)",
+  "emplacement": "Carte de l'article « Le scan express avant de publier »",
+  "priorite": "Conseillée",
+  "zone_texte": "bas",
+  "alt": "Une loupe et un petit sablier posés sur un bureau blanc, à côté de pastilles adhésives orange",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Top-down view of a brass magnifying glass and a small hourglass with orange sand on a clean white desk, a few blank square sticky notes in terracotta orange and light blue scattered around, a sense of a quick careful check, nothing written anywhere.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/appel-fond.jpg",
+  "nom": "grok/appel-fond",
+  "role": "section-fond",
+  "page": "Accueil",
+  "emplacement": "Fond de l'appel final « Et si on parlait de toi ? »",
+  "priorite": "Conseillée",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "alt": "Mur bleu à chevrons baigné de soleil, ombre d'une plante",
+  "gabarit": "section-fond",
+  "consigne_scene": "Close view of a wall covered with deep cobalt blue herringbone-textured wallpaper, warm afternoon sunlight falling diagonally across it with the soft shadow of a large leafy plant, the left two thirds of the image calm and evenly lit, no furniture, no frame, nothing written.",
+  "beaute": 4,
+  "cadrage": [
+   40,
+   50
+  ]
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "nom": "grok/page-404",
+  "role": "404",
+  "page": "404",
+  "emplacement": "Haut de la page 404",
+  "priorite": "Conseillée",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "alt": "Fauteuil orange vide, une paire de lunettes posée sur l'assise",
+  "gabarit": "404",
+  "consigne_scene": "An empty terracotta-orange velvet armchair in a bright room with a soft light blue wall, a pair of round tortoiseshell glasses left on the seat, the consultation seems over, gentle and slightly funny mood, the left half of the image calm and empty, nobody in the room.",
+  "beaute": 4,
+  "cadrage": [
+   62,
+   55
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+[
+  { "id": "strategie", "nom": { "fr": "Stratégie" } },
+  { "id": "reseaux", "nom": { "fr": "Réseaux sociaux" } },
+  { "id": "site", "nom": { "fr": "Site internet" } },
+  { "id": "google", "nom": { "fr": "Google My Business" } },
+  { "id": "photos", "nom": { "fr": "Photos & Vidéos" } },
+  { "id": "supports", "nom": { "fr": "Supports de communication" } },
+  { "id": "canva", "nom": { "fr": "Canva & CapCut" } }
+]

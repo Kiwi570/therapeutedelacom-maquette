@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Qui je suis · Manon, Thérapeute de la Com&#39;</title>
+<meta name="description" content="Master en communication et marketing, 7 ans comme responsable communication : Manon raconte son parcours et sa conviction.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://therapeutedelacom-maquette.vercel.app/qui-je-suis">
+<style>:root{--fond:#ffffff;--texte:#1c2b2e;--voile-fond:#2f5f6b;--ouverture-fond:#ffffff;--menu-fond:#2f5f6b}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/parkinsans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Parkinsans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Caveat';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Parkinsans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM Sans secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Manon, Thérapeute de la Com&#39;">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Qui je suis · Manon, Thérapeute de la Com&#39;">
+<meta property="og:description" content="Master en communication et marketing, 7 ans comme responsable communication : Manon raconte son parcours et sa conviction.">
+<meta property="og:url" content="https://therapeutedelacom-maquette.vercel.app/qui-je-suis">
+<meta property="og:image" content="https://therapeutedelacom-maquette.vercel.app/assets/partage/manon-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portrait de Manon devant une étagère">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Manon, Thérapeute de la Com'","url":"https://therapeutedelacom-maquette.vercel.app/","telephone":"+33761114096","email":"manon@therapeutedelacom.fr","areaServed":"FR","founder":{"@type":"Person","name":"Manon Bonnet"},"sameAs":["https://www.instagram.com/therapeute_de_la_com/"],"description":"Accompagnement en communication pour les entreprises qui n'ont pas le temps, les ressources ou les compétences en interne : diagnostic et stratégie, accompagnement et formation, délégation de missions."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Qui je suis</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo.svg" alt="" width="96" height="96" data-ouverture-objet>
+  <p class="ouverture-nom">Manon</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Thérapeute de la com&#39;</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Manon, Thérapeute de la Com&#39;" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="44" height="44"><span class="logo-mots"><span class="logo-nom">Manon</span><span class="logo-sous">Thérapeute de la com&#39;</span></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/qui-je-suis" data-libelle="Qui je suis" aria-current="page">Qui je suis</a></li><li><a href="/le-cabinet" data-libelle="Le Cabinet">Le Cabinet</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton entete-bouton" href="/contact" data-libelle="Contact">On parle de ta com&#39; ?</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/accompagnements" class="menu-lien" data-libelle="Accompagnements">Accompagnements</a></li><li style="--i:2"><a href="/qui-je-suis" class="menu-lien" data-libelle="Qui je suis" aria-current="page">Qui je suis</a></li><li style="--i:3"><a href="/le-cabinet" class="menu-lien" data-libelle="Le Cabinet">Le Cabinet</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33761114096">Appeler 07 61 11 40 96</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="qui-tete" id="debut">
+  <figure class="media qui-photo" data-prioritaire data-iris-centre data-effet="respire-qui" style="--cadrage:38% 60%;--cadrage-mobile:34% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/manon-ouverture-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/manon-ouverture-1280.webp" srcset="/assets/images/manon-ouverture-640.webp 640w, /assets/images/manon-ouverture-1280.webp 1280w, /assets/images/manon-ouverture-1920.webp 1920w" sizes="100vw" alt="Manon rit devant son ordinateur, mur bleu à chevrons" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  <div class="qui-texte conteneur">
+    <h1 class="qui-titre" data-anime="gsap"><span data-haut-ligne>Hello,</span> <span data-haut-ligne class="qui-titre-2">moi c&#39;est Manon.</span></h1>
+    <p class="qui-sous" data-haut-apparait>La Thérapeute de la Com&#39; derrière tout ça.</p>
+    <p class="qui-actions" data-haut-apparait><a href="/contact#demande" class="bouton" data-libelle="Contact" data-action-principale>On parle de ta com&#39; ?</a><span class="qui-info" data-info-cle>7 ans comme responsable communication</span></p>
+  </div>
+</section>
+<section class="parcours" id="parcours">
+  <div class="conteneur parcours-grille">
+    <div>
+      <h2 data-anime="lignes">Mon parcours</h2>
+      <p data-anime>Diplômée d&#39;un master en communication/marketing et forte de 7 ans d&#39;expérience comme responsable communication, j&#39;accompagne les entreprises qui n&#39;ont pas forcément le temps, les ressources ou les compétences en interne pour gérer leur communication.</p>
+      <p data-anime>J&#39;aime découvrir de nouveaux métiers, comprendre le quotidien des entrepreneurs et trouver des solutions concrètes, adaptées à leur réalité.</p>
+    </div>
+    <ol class="reperes" data-anime="cascade">
+      <li><span class="repere-grand">Master</span><span>en communication et marketing</span></li>
+      <li><span class="repere-grand"><span data-compteur="7">7</span> ans</span><span>comme responsable communication</span></li>
+      <li><span class="repere-grand">France</span><span>zone d&#39;intervention : toute la France</span></li>
+    </ol>
+  </div>
+  <svg class="parcours-fil" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" data-fx="trace" data-visuel><path d="M0 80 C 200 10, 320 120, 520 60 S 860 0, 1000 70 S 1150 90, 1200 40" fill="none" stroke="#86b1bc" stroke-width="4" stroke-linecap="round"/></svg>
+</section>
+<section class="pourqui fond-bleu" id="pour-qui">
+  <div class="conteneur pourqui-grille">
+    <figure class="media pourqui-photo" data-fx="zoom" style="--cadrage:38% 35%">
+  <picture>
+    <img src="/assets/images/formule-deleguer-1168.webp" srcset="/assets/images/formule-deleguer-480.webp 480w, /assets/images/formule-deleguer-640.webp 640w, /assets/images/formule-deleguer-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 36vw" alt="Manon en chemisier fleuri, au travail sur son ordinateur" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h2 data-anime="lignes">Pour qui ?</h2>
+      <p class="pourqui-texte" data-anime>Les indépendants, les artisans, les commerçants, les petites entreprises… et tout particulièrement les pros du bien-être.</p>
+    </div>
+  </div>
+</section>
+<section class="conviction fond-profond" id="conviction">
+  <p class="conviction-texte conteneur" data-anime="mots"><span>La communication doit s&#39;adapter</span> <span>à ton entreprise.</span> <span class="conviction-fin">Pas l&#39;inverse.</span></p>
+</section>
+<section class="qui-temoin" id="temoignage">
+  <div class="conteneur qui-temoin-grille">
+    <h2 data-anime="lignes">Ce qu&#39;en dit Marie Bo</h2>
+    <figure class="qui-temoin-carte" data-anime>
+      <blockquote><p>Ce que j&#39;ai particulièrement apprécié dans l&#39;accompagnement de Manon, c&#39;est sa douceur, sa bienveillance et son écoute sincère. Elle cherche avant tout à comprendre, sans jamais imposer une solution toute faite.</p><p>Son approche humaine et sa vision très juste de la communication m&#39;ont permis de prendre du recul sur la pression que je me mettais et d&#39;y voir beaucoup plus clair.</p><p>Aujourd&#39;hui, je sais mieux dans quelle direction aller et comment aborder ma communication de manière plus sereine.</p><p>Travailler avec Manon, c&#39;est avancer avec une professionnelle compétente, profondément humaine et à l&#39;écoute. Je recommande les yeux fermés.</p></blockquote>
+      <figcaption>Marie Bo</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="qui-fin fond-bleu" id="fin">
+  <div class="conteneur qui-fin-rangee" data-anime>
+    <img src="/assets/images/logo.svg" alt="" width="64" height="64" class="hesite-logo" data-effet="roule">
+    <p class="qui-fin-titre">Et toi, qu&#39;est-ce qui se passe dans ta com&#39; ?</p>
+    <a href="/contact#demande" class="bouton bouton--encre" data-libelle="Contact">Raconte-moi</a>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="" width="64" height="64">
+      <p class="pied-nom">Manon<span>Thérapeute de la com&#39;</span></p>
+      <p class="pied-conviction">La communication qui s&#39;adapte à ton entreprise. Pas l&#39;inverse.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Coordonnées</p>
+      <p><a href="tel:+33761114096">07 61 11 40 96</a><br><a href="mailto:manon@therapeutedelacom.fr">manon@therapeutedelacom.fr</a><br>Toute la France</p>
+      <p><a href="https://www.instagram.com/therapeute_de_la_com/" target="_blank" rel="noopener">Suis-moi sur Instagram</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/qui-je-suis" data-libelle="Qui je suis" aria-current="page">Qui je suis</a></li><li><a href="/le-cabinet" data-libelle="Le Cabinet">Le Cabinet</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>Maquette de démonstration : formulaire simulé, rien n&#39;est envoyé.</p><p>© 2026 Manon, Thérapeute de la Com&#39;</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33761114096">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">On parle de ta com&#39; ?</a>
+</div>
+</body>
+</html>
