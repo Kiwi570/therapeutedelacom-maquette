@@ -1,17 +1,14 @@
 {
- "id": "20261211-144435-standard-cible-partiel",
- "date": "2026-12-11T13:45:17.749Z",
- "date_locale": "2026-12-11T14:45:17+01:00",
- "niveau": "standard",
- "pages": "/,/le-cabinet/3-types-de-contenus",
- "etapes": [
-  "fichiers",
-  "mesures"
- ],
+ "id": "20261211-144801-complet",
+ "date": "2026-12-11T14:10:32.785Z",
+ "date_locale": "2026-12-11T15:10:32+01:00",
+ "niveau": "complet",
+ "pages": "toutes",
+ "etapes": "toutes",
  "version": "1",
  "echecs": 0,
- "aRegarder": 3,
- "nonLances": 0,
+ "aRegarder": 11,
+ "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
 }
